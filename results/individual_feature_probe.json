@@ -1,0 +1,362 @@
+[
+    {
+        "feature": "ack_count",
+        "accuracy": 0.978847651180898,
+        "balanced_accuracy": 0.9785869764643349,
+        "precision": 0.9842981977061714,
+        "recall": 0.9715633423180593,
+        "f1_score": 0.9778893109061313,
+        "roc_auc": 0.994978317266053,
+        "mutual_information": 0.6219628375223637
+    },
+    {
+        "feature": "Tot sum",
+        "accuracy": 0.9832597975603425,
+        "balanced_accuracy": 0.9833765706407216,
+        "precision": 0.978871355977534,
+        "recall": 0.9865229110512129,
+        "f1_score": 0.9826822392267418,
+        "roc_auc": 0.9942320942910566,
+        "mutual_information": 0.6543169785425863
+    },
+    {
+        "feature": "AVG",
+        "accuracy": 0.9835193355826629,
+        "balanced_accuracy": 0.9833470937244522,
+        "precision": 0.9869529763522696,
+        "recall": 0.9787061994609164,
+        "f1_score": 0.9828122885370145,
+        "roc_auc": 0.9917391616684069,
+        "mutual_information": 0.636568618306802
+    },
+    {
+        "feature": "Header_Length",
+        "accuracy": 0.9820269919543213,
+        "balanced_accuracy": 0.9824676091185525,
+        "precision": 0.9691317483252332,
+        "recall": 0.9943396226415094,
+        "f1_score": 0.9815738708175348,
+        "roc_auc": 0.9908454782275538,
+        "mutual_information": 0.621281806188382
+    },
+    {
+        "feature": "IAT",
+        "accuracy": 0.940371139371918,
+        "balanced_accuracy": 0.9409665055891472,
+        "precision": 0.9220880405142189,
+        "recall": 0.9570080862533693,
+        "f1_score": 0.9392235963229945,
+        "roc_auc": 0.9767830836227063,
+        "mutual_information": 0.5600922720320758
+    },
+    {
+        "feature": "ack_flag_number",
+        "accuracy": 0.9499091616921879,
+        "balanced_accuracy": 0.9482099350023878,
+        "precision": 0.9928825622775801,
+        "recall": 0.9024258760107817,
+        "f1_score": 0.9454956227054504,
+        "roc_auc": 0.976533566922718,
+        "mutual_information": 0.5491132057157995
+    },
+    {
+        "feature": "Rate",
+        "accuracy": 0.9342071113418116,
+        "balanced_accuracy": 0.9340006111232526,
+        "precision": 0.9344818231144872,
+        "recall": 0.9284366576819407,
+        "f1_score": 0.9314494321254733,
+        "roc_auc": 0.9725169576584672,
+        "mutual_information": 0.5523313896576212
+    },
+    {
+        "feature": "Max",
+        "accuracy": 0.9366727225538541,
+        "balanced_accuracy": 0.9353603603603604,
+        "precision": 0.9661458333333334,
+        "recall": 0.9,
+        "f1_score": 0.9319006419201786,
+        "roc_auc": 0.9723202734405563,
+        "mutual_information": 0.5263458394004019
+    },
+    {
+        "feature": "HTTPS",
+        "accuracy": 0.9600311445626785,
+        "balanced_accuracy": 0.9605209994360937,
+        "precision": 0.9449385299503008,
+        "recall": 0.9737196765498652,
+        "f1_score": 0.9591132350988982,
+        "roc_auc": 0.9706785205016337,
+        "mutual_information": 0.540415329082107
+    },
+    {
+        "feature": "Time_To_Live",
+        "accuracy": 0.9481572800415261,
+        "balanced_accuracy": 0.9495736302340076,
+        "precision": 0.9119074281448302,
+        "recall": 0.9877358490566037,
+        "f1_score": 0.9483082098725496,
+        "roc_auc": 0.9606582660827944,
+        "mutual_information": 0.5281969883391806
+    },
+    {
+        "feature": "Variance",
+        "accuracy": 0.935504801453413,
+        "balanced_accuracy": 0.9367180185576411,
+        "precision": 0.903643216080402,
+        "recall": 0.9694070080862534,
+        "f1_score": 0.935370611183355,
+        "roc_auc": 0.9582540677469924,
+        "mutual_information": 0.509548631906676
+    },
+    {
+        "feature": "Std",
+        "accuracy": 0.935504801453413,
+        "balanced_accuracy": 0.9367180185576411,
+        "precision": 0.903643216080402,
+        "recall": 0.9694070080862534,
+        "f1_score": 0.935370611183355,
+        "roc_auc": 0.9581868762293292,
+        "mutual_information": 0.5095558147818926
+    },
+    {
+        "feature": "TCP",
+        "accuracy": 0.7871788216973786,
+        "balanced_accuracy": 0.7946597540937164,
+        "precision": 0.6944757609921083,
+        "recall": 0.9962264150943396,
+        "f1_score": 0.8184233835252436,
+        "roc_auc": 0.8924272149507999,
+        "mutual_information": 0.3642478685972621
+    },
+    {
+        "feature": "psh_flag_number",
+        "accuracy": 0.8554373215676097,
+        "balanced_accuracy": 0.8605575589066154,
+        "precision": 0.7696862663619364,
+        "recall": 0.9985175202156334,
+        "f1_score": 0.8692948492314913,
+        "roc_auc": 0.8835629935865785,
+        "mutual_information": 0.3720106946056778
+    },
+    {
+        "feature": "UDP",
+        "accuracy": 0.7583052167142487,
+        "balanced_accuracy": 0.7668338823999201,
+        "precision": 0.6665164488508337,
+        "recall": 0.9966307277628033,
+        "f1_score": 0.798811774237105,
+        "roc_auc": 0.8215243376799981,
+        "mutual_information": 0.2739292838544547
+    },
+    {
+        "feature": "Min",
+        "accuracy": 0.7964573059953283,
+        "balanced_accuracy": 0.8034518683103589,
+        "precision": 0.7051834818434416,
+        "recall": 0.9919137466307277,
+        "f1_score": 0.8243265946127569,
+        "roc_auc": 0.8064403520771446,
+        "mutual_information": 0.26319633591111047
+    },
+    {
+        "feature": "syn_flag_number",
+        "accuracy": 0.647093174150013,
+        "balanced_accuracy": 0.6334905660377359,
+        "precision": 1.0,
+        "recall": 0.2669811320754717,
+        "f1_score": 0.42144452717795977,
+        "roc_auc": 0.6758456148196714,
+        "mutual_information": 0.1344686093739058
+    },
+    {
+        "feature": "Protocol Type",
+        "accuracy": 0.661497534388788,
+        "balanced_accuracy": 0.6516959344789534,
+        "precision": 0.8103691180614258,
+        "recall": 0.3876010781671159,
+        "f1_score": 0.5243869085604886,
+        "roc_auc": 0.6612048875020574,
+        "mutual_information": 0.10068100664178359
+    },
+    {
+        "feature": "ICMP",
+        "accuracy": 0.6361925772125616,
+        "balanced_accuracy": 0.6221746342029362,
+        "precision": 0.9994490358126722,
+        "recall": 0.2444743935309973,
+        "f1_score": 0.39285327558202493,
+        "roc_auc": 0.6496370949790763,
+        "mutual_information": 0.11035373352736211
+    },
+    {
+        "feature": "syn_count",
+        "accuracy": 0.6276927069815728,
+        "balanced_accuracy": 0.6134098384098384,
+        "precision": 0.991812865497076,
+        "recall": 0.22857142857142856,
+        "f1_score": 0.37152245345016427,
+        "roc_auc": 0.63836231784345,
+        "mutual_information": 0.09234091605961492
+    },
+    {
+        "feature": "ARP",
+        "accuracy": 0.5668310407474695,
+        "balanced_accuracy": 0.5823178636857882,
+        "precision": 0.526401703335699,
+        "recall": 0.9995956873315364,
+        "f1_score": 0.6896327289632729,
+        "roc_auc": 0.6201268569782721,
+        "mutual_information": 0.08706161730925377
+    },
+    {
+        "feature": "IPv",
+        "accuracy": 0.5668310407474695,
+        "balanced_accuracy": 0.5823178636857882,
+        "precision": 0.526401703335699,
+        "recall": 0.9995956873315364,
+        "f1_score": 0.6896327289632729,
+        "roc_auc": 0.6201268569782721,
+        "mutual_information": 0.09251308093170518
+    },
+    {
+        "feature": "fin_flag_number",
+        "accuracy": 0.5859719698935895,
+        "balanced_accuracy": 0.5700134770889488,
+        "precision": 1.0,
+        "recall": 0.14002695417789757,
+        "f1_score": 0.24565551483626907,
+        "roc_auc": 0.6084281889706418,
+        "mutual_information": 0.07812164293750623
+    },
+    {
+        "feature": "DNS",
+        "accuracy": 0.5646249675577472,
+        "balanced_accuracy": 0.5802052052052052,
+        "precision": 0.5251238499646143,
+        "recall": 1.0,
+        "f1_score": 0.688631090487239,
+        "roc_auc": 0.6018738583597074,
+        "mutual_information": 0.0707168014768238
+    },
+    {
+        "feature": "fin_count",
+        "accuracy": 0.5775369841681807,
+        "balanced_accuracy": 0.5612533692722372,
+        "precision": 1.0,
+        "recall": 0.1225067385444744,
+        "f1_score": 0.218273502221155,
+        "roc_auc": 0.5917278970345007,
+        "mutual_information": 0.054443739051293516
+    },
+    {
+        "feature": "rst_flag_number",
+        "accuracy": 0.5937581105631975,
+        "balanced_accuracy": 0.5781045533404024,
+        "precision": 0.9991386735572783,
+        "recall": 0.15633423180592992,
+        "f1_score": 0.2703647593520569,
+        "roc_auc": 0.5828688779750101,
+        "mutual_information": 0.058570391300102775
+    },
+    {
+        "feature": "HTTP",
+        "accuracy": 0.5426291201661043,
+        "balanced_accuracy": 0.5589530905568642,
+        "precision": 0.5128364819043665,
+        "recall": 0.9987870619946092,
+        "f1_score": 0.6777010653376617,
+        "roc_auc": 0.5754256277841183,
+        "mutual_information": 0.04818049152253567
+    },
+    {
+        "feature": "rst_count",
+        "accuracy": 0.5884375811056319,
+        "balanced_accuracy": 0.572906902859733,
+        "precision": 0.9432098765432099,
+        "recall": 0.15444743935309974,
+        "f1_score": 0.2654313839027215,
+        "roc_auc": 0.573766632198236,
+        "mutual_information": 0.0506549701158141
+    },
+    {
+        "feature": "SSH",
+        "accuracy": 0.49370620295873346,
+        "balanced_accuracy": 0.5118243243243243,
+        "precision": 0.4874203507849964,
+        "recall": 1.0,
+        "f1_score": 0.6553901868127014,
+        "roc_auc": 0.5126796186348074,
+        "mutual_information": 0.006348002143867992
+    },
+    {
+        "feature": "DHCP",
+        "accuracy": 0.48896963405138855,
+        "balanced_accuracy": 0.5072572572572572,
+        "precision": 0.4850941422594142,
+        "recall": 1.0,
+        "f1_score": 0.6532840288783236,
+        "roc_auc": 0.5094487007222857,
+        "mutual_information": 0.0028385555251666528
+    },
+    {
+        "feature": "ece_flag_number",
+        "accuracy": 0.4827407215157021,
+        "balanced_accuracy": 0.5012512512512513,
+        "precision": 0.48206860706860705,
+        "recall": 1.0,
+        "f1_score": 0.6505348062423286,
+        "roc_auc": 0.5015873353137504,
+        "mutual_information": 0.0
+    },
+    {
+        "feature": "IGMP",
+        "accuracy": 0.4826109525045419,
+        "balanced_accuracy": 0.5011261261261262,
+        "precision": 0.4820059763544238,
+        "recall": 1.0,
+        "f1_score": 0.650477776803717,
+        "roc_auc": 0.5013950608290231,
+        "mutual_information": 0.0
+    },
+    {
+        "feature": "IRC",
+        "accuracy": 0.4818972229431612,
+        "balanced_accuracy": 0.5004379379379379,
+        "precision": 0.4816617981174943,
+        "recall": 1.0,
+        "f1_score": 0.6501642935377875,
+        "roc_auc": 0.5009092229021475,
+        "mutual_information": 0.0
+    },
+    {
+        "feature": "cwr_flag_number",
+        "accuracy": 0.4822216454710615,
+        "balanced_accuracy": 0.5007507507507507,
+        "precision": 0.4818181818181818,
+        "recall": 1.0,
+        "f1_score": 0.6503067484662577,
+        "roc_auc": 0.5008853192815457,
+        "mutual_information": 0.0
+    },
+    {
+        "feature": "SMTP",
+        "accuracy": 0.5189462756293797,
+        "balanced_accuracy": 0.5004043126684636,
+        "precision": 1.0,
+        "recall": 0.0008086253369272237,
+        "f1_score": 0.0016159439806086723,
+        "roc_auc": 0.5004043126684636,
+        "mutual_information": 0.0
+    },
+    {
+        "feature": "Telnet",
+        "accuracy": 0.5188813911237996,
+        "balanced_accuracy": 0.5003369272237197,
+        "precision": 1.0,
+        "recall": 0.0006738544474393531,
+        "f1_score": 0.0013468013468013469,
+        "roc_auc": 0.5003369272237197,
+        "mutual_information": 0.0
+    }
+]

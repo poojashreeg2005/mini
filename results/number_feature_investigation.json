@@ -1,0 +1,57 @@
+{
+    "feature": "Number",
+    "samples_analyzed": 77060,
+    "unique_values": 44,
+    "normal_statistics": {
+        "min": 1.0,
+        "max": 10.0,
+        "mean": 9.99727240878835,
+        "median": 10.0
+    },
+    "attack_statistics": {
+        "min": 1.0,
+        "max": 100.0,
+        "mean": 99.92967275863928,
+        "median": 100.0
+    },
+    "percentiles": {
+        "0": {
+            "0": 1.0,
+            "1": 10.0,
+            "5": 10.0,
+            "10": 10.0,
+            "25": 10.0,
+            "50": 10.0,
+            "75": 10.0,
+            "90": 10.0,
+            "95": 10.0,
+            "99": 10.0,
+            "100": 10.0
+        },
+        "1": {
+            "0": 1.0,
+            "1": 100.0,
+            "5": 100.0,
+            "10": 100.0,
+            "25": 100.0,
+            "50": 100.0,
+            "75": 100.0,
+            "90": 100.0,
+            "95": 100.0,
+            "99": 100.0,
+            "100": 100.0
+        }
+    },
+    "ranges_overlap": true,
+    "overlap_interval": [
+        1.0,
+        10.0
+    ],
+    "best_threshold_test": {
+        "threshold": 10.5,
+        "rule": "Number > threshold => Attack",
+        "accuracy": 0.9998961847910719,
+        "balanced_accuracy": 0.9998921774758747
+    },
+    "cleaned_correlation_with_label": 0.9994058645965552
+}

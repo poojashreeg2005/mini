@@ -1,0 +1,1021 @@
+{
+    "status": "success",
+    "algorithm": "FedAvg",
+    "model": "NumPy Neural Network",
+    "client_count": 5,
+    "rounds": 5,
+    "local_epochs": 2,
+    "feature_count": 37,
+    "training_samples": 77057,
+    "test_samples": 19266,
+    "threshold": 0.5,
+    "initial_metrics": {
+        "accuracy": 50.1765,
+        "precision": 48.2926,
+        "recall": 49.4016,
+        "f1_score": 48.8408,
+        "specificity": 50.8958,
+        "false_positive_rate": 49.1042,
+        "false_negative_rate": 50.5984,
+        "loss": 0.772309,
+        "true_positives": 4582,
+        "true_negatives": 5085,
+        "false_positives": 4906,
+        "false_negatives": 4693,
+        "total_samples": 19266,
+        "benign_samples": 9991,
+        "attack_samples": 9275
+    },
+    "final_metrics": {
+        "accuracy": 99.8962,
+        "precision": 99.946,
+        "recall": 99.8383,
+        "f1_score": 99.8921,
+        "specificity": 99.95,
+        "false_positive_rate": 0.05,
+        "false_negative_rate": 0.1617,
+        "loss": 0.022337,
+        "true_positives": 9260,
+        "true_negatives": 9986,
+        "false_positives": 5,
+        "false_negatives": 15,
+        "total_samples": 19266,
+        "benign_samples": 9991,
+        "attack_samples": 9275
+    },
+    "history": [
+        {
+            "round": 1,
+            "global_metrics": {
+                "accuracy": 99.128,
+                "precision": 98.4673,
+                "recall": 99.7412,
+                "f1_score": 99.1002,
+                "specificity": 98.5587,
+                "false_positive_rate": 1.4413,
+                "false_negative_rate": 0.2588,
+                "loss": 0.180923,
+                "true_positives": 9251,
+                "true_negatives": 9847,
+                "false_positives": 144,
+                "false_negatives": 24,
+                "total_samples": 19266,
+                "benign_samples": 9991,
+                "attack_samples": 9275
+            },
+            "client_metrics": [
+                {
+                    "client": "Smart Home",
+                    "samples": 19702,
+                    "accuracy": 96.3151,
+                    "f1_score": 75.1029,
+                    "training_time_seconds": 0.098
+                },
+                {
+                    "client": "Smart Campus",
+                    "samples": 13761,
+                    "accuracy": 99.673,
+                    "f1_score": 99.3718,
+                    "training_time_seconds": 0.1
+                },
+                {
+                    "client": "Industrial IoT",
+                    "samples": 11636,
+                    "accuracy": 99.0289,
+                    "f1_score": 99.0003,
+                    "training_time_seconds": 0.063
+                },
+                {
+                    "client": "Healthcare IoT",
+                    "samples": 13238,
+                    "accuracy": 97.9378,
+                    "f1_score": 98.562,
+                    "training_time_seconds": 0.064
+                },
+                {
+                    "client": "Smart City",
+                    "samples": 18720,
+                    "accuracy": 97.7297,
+                    "f1_score": 98.7438,
+                    "training_time_seconds": 0.114
+                }
+            ],
+            "participating_clients": 5,
+            "accepted_clients": 5,
+            "rejected_clients": 0,
+            "aggregation_performed": true,
+            "aggregation_diagnostics": {
+                "aggregation_method": "fedavg",
+                "clip_norm": 2.0,
+                "clipped_client_indices": [],
+                "pre_clip_norms": {
+                    "0": 1.11492237,
+                    "1": 1.01706138,
+                    "2": 0.95394821,
+                    "3": 1.00181147,
+                    "4": 1.09948556
+                },
+                "post_clip_norms": {
+                    "0": 1.11492237,
+                    "1": 1.01706138,
+                    "2": 0.95394821,
+                    "3": 1.00181147,
+                    "4": 1.09948556
+                }
+            },
+            "round_time_seconds": 0.5516645908355713
+        },
+        {
+            "round": 2,
+            "global_metrics": {
+                "accuracy": 99.782,
+                "precision": 99.7629,
+                "recall": 99.7844,
+                "f1_score": 99.7736,
+                "specificity": 99.7798,
+                "false_positive_rate": 0.2202,
+                "false_negative_rate": 0.2156,
+                "loss": 0.07842,
+                "true_positives": 9255,
+                "true_negatives": 9969,
+                "false_positives": 22,
+                "false_negatives": 20,
+                "total_samples": 19266,
+                "benign_samples": 9991,
+                "attack_samples": 9275
+            },
+            "client_metrics": [
+                {
+                    "client": "Smart Home",
+                    "samples": 19702,
+                    "accuracy": 99.9137,
+                    "f1_score": 99.5313,
+                    "training_time_seconds": 0.165
+                },
+                {
+                    "client": "Smart Campus",
+                    "samples": 13761,
+                    "accuracy": 99.8547,
+                    "f1_score": 99.7218,
+                    "training_time_seconds": 0.085
+                },
+                {
+                    "client": "Industrial IoT",
+                    "samples": 11636,
+                    "accuracy": 99.7766,
+                    "f1_score": 99.7683,
+                    "training_time_seconds": 0.083
+                },
+                {
+                    "client": "Healthcare IoT",
+                    "samples": 13238,
+                    "accuracy": 99.5543,
+                    "f1_score": 99.6855,
+                    "training_time_seconds": 0.073
+                },
+                {
+                    "client": "Smart City",
+                    "samples": 18720,
+                    "accuracy": 99.562,
+                    "f1_score": 99.7551,
+                    "training_time_seconds": 0.09
+                }
+            ],
+            "participating_clients": 5,
+            "accepted_clients": 5,
+            "rejected_clients": 0,
+            "aggregation_performed": true,
+            "aggregation_diagnostics": {
+                "aggregation_method": "fedavg",
+                "clip_norm": 2.0,
+                "clipped_client_indices": [],
+                "pre_clip_norms": {
+                    "0": 0.57478806,
+                    "1": 0.46862291,
+                    "2": 0.41295513,
+                    "3": 0.45713124,
+                    "4": 0.56364385
+                },
+                "post_clip_norms": {
+                    "0": 0.57478806,
+                    "1": 0.46862291,
+                    "2": 0.41295513,
+                    "3": 0.45713124,
+                    "4": 0.56364385
+                }
+            },
+            "round_time_seconds": 0.5207114219665527
+        },
+        {
+            "round": 3,
+            "global_metrics": {
+                "accuracy": 99.8702,
+                "precision": 99.9244,
+                "recall": 99.8059,
+                "f1_score": 99.8651,
+                "specificity": 99.9299,
+                "false_positive_rate": 0.0701,
+                "false_negative_rate": 0.1941,
+                "loss": 0.04524,
+                "true_positives": 9257,
+                "true_negatives": 9984,
+                "false_positives": 7,
+                "false_negatives": 18,
+                "total_samples": 19266,
+                "benign_samples": 9991,
+                "attack_samples": 9275
+            },
+            "client_metrics": [
+                {
+                    "client": "Smart Home",
+                    "samples": 19702,
+                    "accuracy": 99.9188,
+                    "f1_score": 99.559,
+                    "training_time_seconds": 0.102
+                },
+                {
+                    "client": "Smart Campus",
+                    "samples": 13761,
+                    "accuracy": 99.8619,
+                    "f1_score": 99.7357,
+                    "training_time_seconds": 0.066
+                },
+                {
+                    "client": "Industrial IoT",
+                    "samples": 11636,
+                    "accuracy": 99.9227,
+                    "f1_score": 99.9197,
+                    "training_time_seconds": 0.051
+                },
+                {
+                    "client": "Healthcare IoT",
+                    "samples": 13238,
+                    "accuracy": 99.8111,
+                    "f1_score": 99.8666,
+                    "training_time_seconds": 0.06
+                },
+                {
+                    "client": "Smart City",
+                    "samples": 18720,
+                    "accuracy": 99.8397,
+                    "f1_score": 99.9102,
+                    "training_time_seconds": 0.078
+                }
+            ],
+            "participating_clients": 5,
+            "accepted_clients": 5,
+            "rejected_clients": 0,
+            "aggregation_performed": true,
+            "aggregation_diagnostics": {
+                "aggregation_method": "fedavg",
+                "clip_norm": 2.0,
+                "clipped_client_indices": [],
+                "pre_clip_norms": {
+                    "0": 0.36767691,
+                    "1": 0.27739774,
+                    "2": 0.23222211,
+                    "3": 0.26915347,
+                    "4": 0.36223826
+                },
+                "post_clip_norms": {
+                    "0": 0.36767691,
+                    "1": 0.27739774,
+                    "2": 0.23222211,
+                    "3": 0.26915347,
+                    "4": 0.36223826
+                }
+            },
+            "round_time_seconds": 0.37908434867858887
+        },
+        {
+            "round": 4,
+            "global_metrics": {
+                "accuracy": 99.891,
+                "precision": 99.946,
+                "recall": 99.8275,
+                "f1_score": 99.8867,
+                "specificity": 99.95,
+                "false_positive_rate": 0.05,
+                "false_negative_rate": 0.1725,
+                "loss": 0.030369,
+                "true_positives": 9259,
+                "true_negatives": 9986,
+                "false_positives": 5,
+                "false_negatives": 16,
+                "total_samples": 19266,
+                "benign_samples": 9991,
+                "attack_samples": 9275
+            },
+            "client_metrics": [
+                {
+                    "client": "Smart Home",
+                    "samples": 19702,
+                    "accuracy": 99.9239,
+                    "f1_score": 99.5867,
+                    "training_time_seconds": 0.091
+                },
+                {
+                    "client": "Smart Campus",
+                    "samples": 13761,
+                    "accuracy": 99.8619,
+                    "f1_score": 99.7357,
+                    "training_time_seconds": 0.067
+                },
+                {
+                    "client": "Industrial IoT",
+                    "samples": 11636,
+                    "accuracy": 99.9398,
+                    "f1_score": 99.9376,
+                    "training_time_seconds": 0.049
+                },
+                {
+                    "client": "Healthcare IoT",
+                    "samples": 13238,
+                    "accuracy": 99.8489,
+                    "f1_score": 99.8932,
+                    "training_time_seconds": 0.069
+                },
+                {
+                    "client": "Smart City",
+                    "samples": 18720,
+                    "accuracy": 99.8825,
+                    "f1_score": 99.9342,
+                    "training_time_seconds": 0.095
+                }
+            ],
+            "participating_clients": 5,
+            "accepted_clients": 5,
+            "rejected_clients": 0,
+            "aggregation_performed": true,
+            "aggregation_diagnostics": {
+                "aggregation_method": "fedavg",
+                "clip_norm": 2.0,
+                "clipped_client_indices": [],
+                "pre_clip_norms": {
+                    "0": 0.2637077,
+                    "1": 0.18957047,
+                    "2": 0.1531886,
+                    "3": 0.18501565,
+                    "4": 0.26359071
+                },
+                "post_clip_norms": {
+                    "0": 0.2637077,
+                    "1": 0.18957047,
+                    "2": 0.1531886,
+                    "3": 0.18501565,
+                    "4": 0.26359071
+                }
+            },
+            "round_time_seconds": 0.40082383155822754
+        },
+        {
+            "round": 5,
+            "global_metrics": {
+                "accuracy": 99.8962,
+                "precision": 99.946,
+                "recall": 99.8383,
+                "f1_score": 99.8921,
+                "specificity": 99.95,
+                "false_positive_rate": 0.05,
+                "false_negative_rate": 0.1617,
+                "loss": 0.022337,
+                "true_positives": 9260,
+                "true_negatives": 9986,
+                "false_positives": 5,
+                "false_negatives": 15,
+                "total_samples": 19266,
+                "benign_samples": 9991,
+                "attack_samples": 9275
+            },
+            "client_metrics": [
+                {
+                    "client": "Smart Home",
+                    "samples": 19702,
+                    "accuracy": 99.9239,
+                    "f1_score": 99.5867,
+                    "training_time_seconds": 0.108
+                },
+                {
+                    "client": "Smart Campus",
+                    "samples": 13761,
+                    "accuracy": 99.8692,
+                    "f1_score": 99.7497,
+                    "training_time_seconds": 0.065
+                },
+                {
+                    "client": "Industrial IoT",
+                    "samples": 11636,
+                    "accuracy": 99.9398,
+                    "f1_score": 99.9376,
+                    "training_time_seconds": 0.051
+                },
+                {
+                    "client": "Healthcare IoT",
+                    "samples": 13238,
+                    "accuracy": 99.8414,
+                    "f1_score": 99.8879,
+                    "training_time_seconds": 0.112
+                },
+                {
+                    "client": "Smart City",
+                    "samples": 18720,
+                    "accuracy": 99.8825,
+                    "f1_score": 99.9342,
+                    "training_time_seconds": 0.089
+                }
+            ],
+            "participating_clients": 5,
+            "accepted_clients": 5,
+            "rejected_clients": 0,
+            "aggregation_performed": true,
+            "aggregation_diagnostics": {
+                "aggregation_method": "fedavg",
+                "clip_norm": 2.0,
+                "clipped_client_indices": [],
+                "pre_clip_norms": {
+                    "0": 0.20290519,
+                    "1": 0.1412428,
+                    "2": 0.11103161,
+                    "3": 0.13899623,
+                    "4": 0.20571507
+                },
+                "post_clip_norms": {
+                    "0": 0.20290519,
+                    "1": 0.1412428,
+                    "2": 0.11103161,
+                    "3": 0.13899623,
+                    "4": 0.20571507
+                }
+            },
+            "round_time_seconds": 0.4534428119659424
+        }
+    ],
+    "security_history": [
+        {
+            "round": 1,
+            "accepted_clients": [
+                "Smart Home",
+                "Smart Campus",
+                "Industrial IoT",
+                "Healthcare IoT",
+                "Smart City"
+            ],
+            "rejected_clients": [],
+            "blocked_clients": [],
+            "security_results": [
+                {
+                    "client_id": "Smart Home",
+                    "accepted": true,
+                    "status": "active",
+                    "trust_score": 100.0,
+                    "reasons": [],
+                    "update_norm": 1.11492237,
+                    "deviation": 0.58315915,
+                    "norm_threshold": 1.29777615,
+                    "deviation_threshold": 1.39856517,
+                    "samples": 19702
+                },
+                {
+                    "client_id": "Smart Campus",
+                    "accepted": true,
+                    "status": "active",
+                    "trust_score": 100.0,
+                    "reasons": [],
+                    "update_norm": 1.01706138,
+                    "deviation": 0.26858582,
+                    "norm_threshold": 1.29777615,
+                    "deviation_threshold": 1.39856517,
+                    "samples": 13761
+                },
+                {
+                    "client_id": "Industrial IoT",
+                    "accepted": true,
+                    "status": "active",
+                    "trust_score": 100.0,
+                    "reasons": [],
+                    "update_norm": 0.95394821,
+                    "deviation": 0.01453227,
+                    "norm_threshold": 1.29777615,
+                    "deviation_threshold": 1.39856517,
+                    "samples": 11636
+                },
+                {
+                    "client_id": "Healthcare IoT",
+                    "accepted": true,
+                    "status": "active",
+                    "trust_score": 100.0,
+                    "reasons": [],
+                    "update_norm": 1.00181147,
+                    "deviation": 0.26671284,
+                    "norm_threshold": 1.29777615,
+                    "deviation_threshold": 1.39856517,
+                    "samples": 13238
+                },
+                {
+                    "client_id": "Smart City",
+                    "accepted": true,
+                    "status": "active",
+                    "trust_score": 100.0,
+                    "reasons": [],
+                    "update_norm": 1.09948556,
+                    "deviation": 0.5750653,
+                    "norm_threshold": 1.29777615,
+                    "deviation_threshold": 1.39856517,
+                    "samples": 18720
+                }
+            ],
+            "adaptive_thresholds": {
+                "norm": {
+                    "median": 1.0170613810055527,
+                    "mad": 0.06311317165334407,
+                    "robust_std": 0.09357158829324791,
+                    "threshold": 1.2977761458852963
+                },
+                "deviation": {
+                    "median": 0.26858581624685185,
+                    "mad": 0.2540535448311598,
+                    "robust_std": 0.37665978556667756,
+                    "threshold": 1.3985651729468844
+                },
+                "calibration_source": "first_round_current_updates"
+            },
+            "aggregation_performed": true,
+            "aggregation_diagnostics": {
+                "aggregation_method": "fedavg",
+                "clip_norm": 2.0,
+                "clipped_client_indices": [],
+                "pre_clip_norms": {
+                    "0": 1.11492237,
+                    "1": 1.01706138,
+                    "2": 0.95394821,
+                    "3": 1.00181147,
+                    "4": 1.09948556
+                },
+                "post_clip_norms": {
+                    "0": 1.11492237,
+                    "1": 1.01706138,
+                    "2": 0.95394821,
+                    "3": 1.00181147,
+                    "4": 1.09948556
+                }
+            },
+            "accepted_client_count": 5,
+            "rejected_client_count": 0
+        },
+        {
+            "round": 2,
+            "accepted_clients": [
+                "Smart Home",
+                "Smart Campus",
+                "Industrial IoT",
+                "Healthcare IoT",
+                "Smart City"
+            ],
+            "rejected_clients": [],
+            "blocked_clients": [],
+            "security_results": [
+                {
+                    "client_id": "Smart Home",
+                    "accepted": true,
+                    "status": "active",
+                    "trust_score": 100.0,
+                    "reasons": [],
+                    "update_norm": 0.57478806,
+                    "deviation": 0.33867542,
+                    "norm_threshold": 1.29777615,
+                    "deviation_threshold": 1.39856517,
+                    "samples": 19702
+                },
+                {
+                    "client_id": "Smart Campus",
+                    "accepted": true,
+                    "status": "active",
+                    "trust_score": 100.0,
+                    "reasons": [],
+                    "update_norm": 0.46862291,
+                    "deviation": 0.15624347,
+                    "norm_threshold": 1.29777615,
+                    "deviation_threshold": 1.39856517,
+                    "samples": 13761
+                },
+                {
+                    "client_id": "Industrial IoT",
+                    "accepted": true,
+                    "status": "active",
+                    "trust_score": 100.0,
+                    "reasons": [],
+                    "update_norm": 0.41295513,
+                    "deviation": 0.00701213,
+                    "norm_threshold": 1.29777615,
+                    "deviation_threshold": 1.39856517,
+                    "samples": 11636
+                },
+                {
+                    "client_id": "Healthcare IoT",
+                    "accepted": true,
+                    "status": "active",
+                    "trust_score": 100.0,
+                    "reasons": [],
+                    "update_norm": 0.45713124,
+                    "deviation": 0.15992554,
+                    "norm_threshold": 1.29777615,
+                    "deviation_threshold": 1.39856517,
+                    "samples": 13238
+                },
+                {
+                    "client_id": "Smart City",
+                    "accepted": true,
+                    "status": "active",
+                    "trust_score": 100.0,
+                    "reasons": [],
+                    "update_norm": 0.56364385,
+                    "deviation": 0.34459843,
+                    "norm_threshold": 1.29777615,
+                    "deviation_threshold": 1.39856517,
+                    "samples": 18720
+                }
+            ],
+            "adaptive_thresholds": {
+                "norm": {
+                    "median": 1.0170613810055527,
+                    "mad": 0.06311317165334407,
+                    "robust_std": 0.09357158829324791,
+                    "threshold": 1.2977761458852963
+                },
+                "deviation": {
+                    "median": 0.26858581624685185,
+                    "mad": 0.2540535448311598,
+                    "robust_std": 0.37665978556667756,
+                    "threshold": 1.3985651729468844
+                },
+                "calibration_source": "historical_accepted_updates"
+            },
+            "aggregation_performed": true,
+            "aggregation_diagnostics": {
+                "aggregation_method": "fedavg",
+                "clip_norm": 2.0,
+                "clipped_client_indices": [],
+                "pre_clip_norms": {
+                    "0": 0.57478806,
+                    "1": 0.46862291,
+                    "2": 0.41295513,
+                    "3": 0.45713124,
+                    "4": 0.56364385
+                },
+                "post_clip_norms": {
+                    "0": 0.57478806,
+                    "1": 0.46862291,
+                    "2": 0.41295513,
+                    "3": 0.45713124,
+                    "4": 0.56364385
+                }
+            },
+            "accepted_client_count": 5,
+            "rejected_client_count": 0
+        },
+        {
+            "round": 3,
+            "accepted_clients": [
+                "Smart Home",
+                "Smart Campus",
+                "Industrial IoT",
+                "Healthcare IoT",
+                "Smart City"
+            ],
+            "rejected_clients": [],
+            "blocked_clients": [],
+            "security_results": [
+                {
+                    "client_id": "Smart Home",
+                    "accepted": true,
+                    "status": "active",
+                    "trust_score": 100.0,
+                    "reasons": [],
+                    "update_norm": 0.36767691,
+                    "deviation": 0.23553211,
+                    "norm_threshold": 1.98404045,
+                    "deviation_threshold": 0.75497174,
+                    "samples": 19702
+                },
+                {
+                    "client_id": "Smart Campus",
+                    "accepted": true,
+                    "status": "active",
+                    "trust_score": 100.0,
+                    "reasons": [],
+                    "update_norm": 0.27739774,
+                    "deviation": 0.10847011,
+                    "norm_threshold": 1.98404045,
+                    "deviation_threshold": 0.75497174,
+                    "samples": 13761
+                },
+                {
+                    "client_id": "Industrial IoT",
+                    "accepted": true,
+                    "status": "active",
+                    "trust_score": 100.0,
+                    "reasons": [],
+                    "update_norm": 0.23222211,
+                    "deviation": 0.00669378,
+                    "norm_threshold": 1.98404045,
+                    "deviation_threshold": 0.75497174,
+                    "samples": 11636
+                },
+                {
+                    "client_id": "Healthcare IoT",
+                    "accepted": true,
+                    "status": "active",
+                    "trust_score": 100.0,
+                    "reasons": [],
+                    "update_norm": 0.26915347,
+                    "deviation": 0.1135288,
+                    "norm_threshold": 1.98404045,
+                    "deviation_threshold": 0.75497174,
+                    "samples": 13238
+                },
+                {
+                    "client_id": "Smart City",
+                    "accepted": true,
+                    "status": "active",
+                    "trust_score": 100.0,
+                    "reasons": [],
+                    "update_norm": 0.36223826,
+                    "deviation": 0.2447661,
+                    "norm_threshold": 1.98404045,
+                    "deviation_threshold": 0.75497174,
+                    "samples": 18720
+                }
+            ],
+            "adaptive_thresholds": {
+                "norm": {
+                    "median": 0.7643681346937132,
+                    "mad": 0.2742192362995389,
+                    "robust_std": 0.40655743973769637,
+                    "threshold": 1.9840404539068024
+                },
+                "deviation": {
+                    "median": 0.2676493258351491,
+                    "mad": 0.10956482118613334,
+                    "robust_std": 0.16244080389056129,
+                    "threshold": 0.754971737506833
+                },
+                "calibration_source": "historical_accepted_updates"
+            },
+            "aggregation_performed": true,
+            "aggregation_diagnostics": {
+                "aggregation_method": "fedavg",
+                "clip_norm": 2.0,
+                "clipped_client_indices": [],
+                "pre_clip_norms": {
+                    "0": 0.36767691,
+                    "1": 0.27739774,
+                    "2": 0.23222211,
+                    "3": 0.26915347,
+                    "4": 0.36223826
+                },
+                "post_clip_norms": {
+                    "0": 0.36767691,
+                    "1": 0.27739774,
+                    "2": 0.23222211,
+                    "3": 0.26915347,
+                    "4": 0.36223826
+                }
+            },
+            "accepted_client_count": 5,
+            "rejected_client_count": 0
+        },
+        {
+            "round": 4,
+            "accepted_clients": [
+                "Smart Home",
+                "Smart Campus",
+                "Industrial IoT",
+                "Healthcare IoT",
+                "Smart City"
+            ],
+            "rejected_clients": [],
+            "blocked_clients": [],
+            "security_results": [
+                {
+                    "client_id": "Smart Home",
+                    "accepted": true,
+                    "status": "active",
+                    "trust_score": 100.0,
+                    "reasons": [],
+                    "update_norm": 0.2637077,
+                    "deviation": 0.17707517,
+                    "norm_threshold": 1.31915422,
+                    "deviation_threshold": 0.72063729,
+                    "samples": 19702
+                },
+                {
+                    "client_id": "Smart Campus",
+                    "accepted": true,
+                    "status": "active",
+                    "trust_score": 100.0,
+                    "reasons": [],
+                    "update_norm": 0.18957047,
+                    "deviation": 0.08109651,
+                    "norm_threshold": 1.31915422,
+                    "deviation_threshold": 0.72063729,
+                    "samples": 13761
+                },
+                {
+                    "client_id": "Industrial IoT",
+                    "accepted": true,
+                    "status": "active",
+                    "trust_score": 100.0,
+                    "reasons": [],
+                    "update_norm": 0.1531886,
+                    "deviation": 0.00669677,
+                    "norm_threshold": 1.31915422,
+                    "deviation_threshold": 0.72063729,
+                    "samples": 11636
+                },
+                {
+                    "client_id": "Healthcare IoT",
+                    "accepted": true,
+                    "status": "active",
+                    "trust_score": 100.0,
+                    "reasons": [],
+                    "update_norm": 0.18501565,
+                    "deviation": 0.08793037,
+                    "norm_threshold": 1.31915422,
+                    "deviation_threshold": 0.72063729,
+                    "samples": 13238
+                },
+                {
+                    "client_id": "Smart City",
+                    "accepted": true,
+                    "status": "active",
+                    "trust_score": 100.0,
+                    "reasons": [],
+                    "update_norm": 0.26359071,
+                    "deviation": 0.18855443,
+                    "norm_threshold": 1.31915422,
+                    "deviation_threshold": 0.72063729,
+                    "samples": 18720
+                }
+            ],
+            "adaptive_thresholds": {
+                "norm": {
+                    "median": 0.46862290840647486,
+                    "mad": 0.19122517058569755,
+                    "robust_std": 0.2835104379103552,
+                    "threshold": 1.3191542221375403
+                },
+                "deviation": {
+                    "median": 0.23553211180437758,
+                    "mad": 0.10906632001012148,
+                    "robust_std": 0.1617017260470061,
+                    "threshold": 0.7206372899453959
+                },
+                "calibration_source": "historical_accepted_updates"
+            },
+            "aggregation_performed": true,
+            "aggregation_diagnostics": {
+                "aggregation_method": "fedavg",
+                "clip_norm": 2.0,
+                "clipped_client_indices": [],
+                "pre_clip_norms": {
+                    "0": 0.2637077,
+                    "1": 0.18957047,
+                    "2": 0.1531886,
+                    "3": 0.18501565,
+                    "4": 0.26359071
+                },
+                "post_clip_norms": {
+                    "0": 0.2637077,
+                    "1": 0.18957047,
+                    "2": 0.1531886,
+                    "3": 0.18501565,
+                    "4": 0.26359071
+                }
+            },
+            "accepted_client_count": 5,
+            "rejected_client_count": 0
+        },
+        {
+            "round": 5,
+            "accepted_clients": [
+                "Smart Home",
+                "Smart Campus",
+                "Industrial IoT",
+                "Healthcare IoT",
+                "Smart City"
+            ],
+            "rejected_clients": [],
+            "blocked_clients": [],
+            "security_results": [
+                {
+                    "client_id": "Smart Home",
+                    "accepted": true,
+                    "status": "active",
+                    "trust_score": 100.0,
+                    "reasons": [],
+                    "update_norm": 0.20290519,
+                    "deviation": 0.14062956,
+                    "norm_threshold": 1.12736483,
+                    "deviation_threshold": 0.5812925,
+                    "samples": 19702
+                },
+                {
+                    "client_id": "Smart Campus",
+                    "accepted": true,
+                    "status": "active",
+                    "trust_score": 100.0,
+                    "reasons": [],
+                    "update_norm": 0.1412428,
+                    "deviation": 0.06426959,
+                    "norm_threshold": 1.12736483,
+                    "deviation_threshold": 0.5812925,
+                    "samples": 13761
+                },
+                {
+                    "client_id": "Industrial IoT",
+                    "accepted": true,
+                    "status": "active",
+                    "trust_score": 100.0,
+                    "reasons": [],
+                    "update_norm": 0.11103161,
+                    "deviation": 0.00629742,
+                    "norm_threshold": 1.12736483,
+                    "deviation_threshold": 0.5812925,
+                    "samples": 11636
+                },
+                {
+                    "client_id": "Healthcare IoT",
+                    "accepted": true,
+                    "status": "active",
+                    "trust_score": 100.0,
+                    "reasons": [],
+                    "update_norm": 0.13899623,
+                    "deviation": 0.07141077,
+                    "norm_threshold": 1.12736483,
+                    "deviation_threshold": 0.5812925,
+                    "samples": 13238
+                },
+                {
+                    "client_id": "Smart City",
+                    "accepted": true,
+                    "status": "active",
+                    "trust_score": 100.0,
+                    "reasons": [],
+                    "update_norm": 0.20571507,
+                    "deviation": 0.15210117,
+                    "norm_threshold": 1.12736483,
+                    "deviation_threshold": 0.5812925,
+                    "samples": 18720
+                }
+            ],
+            "adaptive_thresholds": {
+                "norm": {
+                    "median": 0.3903160186618353,
+                    "mad": 0.16571086985574102,
+                    "robust_std": 0.24568293564812163,
+                    "threshold": 1.1273648256062003
+                },
+                "deviation": {
+                    "median": 0.16850035315048514,
+                    "mad": 0.09280816243776038,
+                    "robust_std": 0.13759738163022353,
+                    "threshold": 0.5812924980411558
+                },
+                "calibration_source": "historical_accepted_updates"
+            },
+            "aggregation_performed": true,
+            "aggregation_diagnostics": {
+                "aggregation_method": "fedavg",
+                "clip_norm": 2.0,
+                "clipped_client_indices": [],
+                "pre_clip_norms": {
+                    "0": 0.20290519,
+                    "1": 0.1412428,
+                    "2": 0.11103161,
+                    "3": 0.13899623,
+                    "4": 0.20571507
+                },
+                "post_clip_norms": {
+                    "0": 0.20290519,
+                    "1": 0.1412428,
+                    "2": 0.11103161,
+                    "3": 0.13899623,
+                    "4": 0.20571507
+                }
+            },
+            "accepted_client_count": 5,
+            "rejected_client_count": 0
+        }
+    ],
+    "security_configuration": {
+        "adaptive_mad_factor": 3.0,
+        "clip_norm": 2.0,
+        "aggregation_method": "fedavg",
+        "threshold_calibration": "historical accepted updates after first round; first-round robust calibration"
+    },
+    "total_training_time_seconds": 3.525,
+    "artifacts": {
+        "model_file": "models\\sentinelfl_federated_nn.npz",
+        "predictions_file": "results\\federated_test_predictions.csv"
+    }
+}

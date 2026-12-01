@@ -1,0 +1,1474 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SentinelFL federated IoT intrusion detection research dashboard">
+
+    <title>SentinelFL | IoT Security Dashboard</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app-shell">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-mark">S<span>+</span></div>
+            <div>
+                <b>SENTINEL<span>FL</span></b>
+                <small>IoT security analytics</small>
+            </div>
+        </div>
+
+        <div class="side-label">WORKSPACE</div>
+
+        <nav id="nav" aria-label="Dashboard pages">
+
+            <button class="nav-item active" data-page="overview">
+                <span class="nav-icon">◈</span> Overview
+            </button>
+
+            <button class="nav-item" data-page="data">
+                <span class="nav-icon">▦</span> Data laboratory
+            </button>
+
+            <button class="nav-item" data-page="federated">
+                <span class="nav-icon">⌘</span> Federated learning
+            </button>
+
+            <button class="nav-item" data-page="energy">
+                <span class="nav-icon">ϟ</span> Energy intelligence
+            </button>
+
+            <button class="nav-item" data-page="security">
+                <span class="nav-icon">⬡</span> Security center
+            </button>
+
+            <button class="nav-item" data-page="iot">
+                <span class="nav-icon">⌁</span> IoT environment
+            </button>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="status-dot"></div>
+            <span>SIMULATION DASHBOARD</span>
+            <small>Local experiment results</small>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div class="crumb">
+                <span>SentinelFL</span>
+                <span class="crumb-slash">/</span>
+                <b id="currentLabel">Overview</b>
+            </div>
+
+            <div class="top-right">
+                <span class="top-tag">BENIGN <i></i> DDoS</span>
+                <div class="avatar">FL</div>
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTAINER -->
+        <div id="pages">
+
+
+            <!-- =================================================
+                 1. OVERVIEW
+            ================================================== -->
+
+            <section class="page active" id="page-overview">
+
+                <div class="hero hero-overview">
+
+                    <div class="hero-content">
+
+                        <div class="eyebrow">
+                            <span class="pulse"></span>
+                            FEDERATED IoT IDS · 5 CLIENTS
+                        </div>
+
+                        <h1>
+                            Protect the edge.<br>
+                            <em>Learn together.</em>
+                        </h1>
+
+                        <p>
+                            Federated learning for network intrusion detection
+                            across simulated IoT clients.
+                        </p>
+
+                        <div class="hero-actions">
+
+                            <button class="primary-btn" data-go="federated">
+                                View federated workflow ↗
+                            </button>
+
+                            <button class="ghost-btn" data-go="data">
+                                Explore dataset
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="hero-orbit">
+
+                        <div class="orbit orbit-1"></div>
+                        <div class="orbit orbit-2"></div>
+                        <div class="orbit orbit-3"></div>
+
+                        <div class="orbit-core">
+                            <div class="core-shield">⬡</div>
+                            <span>GLOBAL<br>MODEL</span>
+                        </div>
+
+                        <div class="orbit-node node-a">C1</div>
+                        <div class="orbit-node node-b">C2</div>
+                        <div class="orbit-node node-c">C3</div>
+                        <div class="orbit-node node-d">C4</div>
+                        <div class="orbit-node node-e">C5</div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- OVERVIEW METRICS -->
+
+                <div class="metric-grid four" id="overviewMetrics"></div>
+
+
+                <!-- PERFORMANCE -->
+
+                <div class="section-row">
+
+                    <div>
+                        <div class="section-kicker">RESULT SNAPSHOT</div>
+                        <h2>Model performance</h2>
+                    </div>
+
+                    <span class="subtle-chip">Existing experiment results</span>
+
+                </div>
+
+
+                <div class="two-grid">
+
+                    <article class="panel chart-panel">
+
+                        <div class="panel-head">
+                            <div>
+                                <h3>Accuracy comparison</h3>
+                                <p>Centralized and federated models</p>
+                            </div>
+                        </div>
+
+                        <canvas id="overviewQuality" height="250"></canvas>
+
+                    </article>
+
+
+                    <article class="panel">
+
+                        <div class="panel-head">
+                            <div>
+                                <h3>Experiment status</h3>
+                                <p>Current implementation</p>
+                            </div>
+                        </div>
+
+                        <div class="status-list">
+
+                            <div>
+                                <span class="status-check done">✓</span>
+                                <div>
+                                    <b>Dataset preprocessing</b>
+                                    <small>Checked and prepared</small>
+                                </div>
+                                <span class="status-pill good">READY</span>
+                            </div>
+
+                            <div>
+                                <span class="status-check done">✓</span>
+                                <div>
+                                    <b>Centralized baselines</b>
+                                    <small>RF and neural network</small>
+                                </div>
+                                <span class="status-pill good">READY</span>
+                            </div>
+
+                            <div>
+                                <span class="status-check done">✓</span>
+                                <div>
+                                    <b>Federated FedAvg</b>
+                                    <small>IID / Non-IID experiments</small>
+                                </div>
+                                <span class="status-pill good">READY</span>
+                            </div>
+
+                            <div>
+                                <span class="status-check pending">•</span>
+                                <div>
+                                    <b>Defense evaluation</b>
+                                    <small>Separate prototype</small>
+                                </div>
+                                <span class="status-pill warn">NOT EVALUATED</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- RESEARCH PIPELINE -->
+
+                <article class="panel flow-panel">
+
+                    <div class="panel-head">
+
+                        <div>
+                            <h3>Research pipeline</h3>
+                            <p>Dataset to global intrusion-detection model</p>
+                        </div>
+
+                        <button class="text-btn" data-go="federated">
+                            Details ↗
+                        </button>
+
+                    </div>
+
+
+                    <div class="diagram-scroll">
+
+                        <svg class="dataflow-svg"
+                             viewBox="0 0 1000 170"
+                             role="img"
+                             aria-label="Dataset preprocessing client local training FedAvg global model">
+
+                            <defs>
+                                <marker id="overviewArrow"
+                                        markerWidth="10"
+                                        markerHeight="10"
+                                        refX="8"
+                                        refY="3"
+                                        orient="auto"
+                                        markerUnits="strokeWidth">
+                                    <path d="M0,0 L0,6 L9,3 z" fill="#53e0d1"/>
+                                </marker>
+                            </defs>
+
+                            <g class="df-node">
+                                <rect x="15" y="46" width="125" height="76" rx="12"/>
+                                <text x="77" y="75">Dataset</text>
+                                <text class="sub" x="77" y="97">IoT traffic</text>
+                            </g>
+
+                            <path class="df-arrow" d="M140 84 H160" marker-end="url(#overviewArrow)"/>
+
+                            <g class="df-node">
+                                <rect x="170" y="46" width="130" height="76" rx="12"/>
+                                <text x="235" y="75">Preprocess</text>
+                                <text class="sub" x="235" y="97">Clean · scale</text>
+                            </g>
+
+                            <path class="df-arrow" d="M300 84 H320" marker-end="url(#overviewArrow)"/>
+
+                            <g class="df-node">
+                                <rect x="330" y="46" width="135" height="76" rx="12"/>
+                                <text x="397" y="75">5 Clients</text>
+                                <text class="sub" x="397" y="97">Non-IID splits</text>
+                            </g>
+
+                            <path class="df-arrow" d="M465 84 H485" marker-end="url(#overviewArrow)"/>
+
+                            <g class="df-node">
+                                <rect x="495" y="46" width="135" height="76" rx="12"/>
+                                <text x="562" y="75">Local train</text>
+                                <text class="sub" x="562" y="97">Neural network</text>
+                            </g>
+
+                            <path class="df-arrow" d="M630 84 H650" marker-end="url(#overviewArrow)"/>
+
+                            <g class="df-node">
+                                <rect x="660" y="46" width="125" height="76" rx="12"/>
+                                <text x="722" y="75">FedAvg</text>
+                                <text class="sub" x="722" y="97">Aggregate</text>
+                            </g>
+
+                            <path class="df-arrow" d="M785 84 H805" marker-end="url(#overviewArrow)"/>
+
+                            <g class="df-node accent">
+                                <rect x="815" y="46" width="170" height="76" rx="12"/>
+                                <text x="900" y="75">Global model</text>
+                                <text class="sub" x="900" y="97">Updated IDS</text>
+                            </g>
+
+                        </svg>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+
+
+            <!-- =================================================
+                 2. DATA LABORATORY
+            ================================================== -->
+
+            <section class="page" id="page-data">
+
+                <div class="page-hero hero-data">
+
+                    <div class="eyebrow">01 / DATA LAYER</div>
+
+                    <h1>Different data.<br><em>Shared learning.</em></h1>
+
+                    <p>
+                        Five simulated clients have different benign and DDoS
+                        traffic proportions.
+                    </p>
+
+                    <div class="hero-statline">
+                        <span><b>77,057</b> usable training rows</span>
+                        <span><b>37</b> features</span>
+                        <span><b>2</b> classes</span>
+                    </div>
+
+                </div>
+
+
+                <div class="two-grid">
+
+                    <article class="panel chart-panel">
+
+                        <div class="panel-head">
+                            <div>
+                                <h3>Client class distribution</h3>
+                                <p>Benign and DDoS share per client</p>
+                            </div>
+                        </div>
+
+                        <canvas id="clientStack" height="300"></canvas>
+
+                        <div class="legend-row">
+                            <span><i class="legend-square teal"></i> BENIGN</span>
+                            <span><i class="legend-square orange"></i> DDoS</span>
+                        </div>
+
+                    </article>
+
+
+                    <article class="panel chart-panel">
+
+                        <div class="panel-head">
+                            <div>
+                                <h3>Training data balance</h3>
+                                <p>All simulated client partitions</p>
+                            </div>
+                        </div>
+
+                        <canvas id="overallDonut" height="300"></canvas>
+
+                        <div class="data-total">
+                            <span><i class="legend-square teal"></i> BENIGN <b>39,960</b></span>
+                            <span><i class="legend-square orange"></i> DDoS <b>37,097</b></span>
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <article class="panel">
+
+                    <div class="panel-head">
+                        <div>
+                            <h3>Client profile</h3>
+                            <p>Local label proportions</p>
+                        </div>
+
+                        <span class="subtle-chip">5 simulated partitions</span>
+                    </div>
+
+                    <div class="client-table-wrap">
+
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Client</th>
+                                    <th>Rows</th>
+                                    <th>Benign</th>
+                                    <th>DDoS</th>
+                                    <th>Majority class</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="clientTable"></tbody>
+
+                        </table>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+
+
+            <!-- =================================================
+                 3. FEDERATED LEARNING
+            ================================================== -->
+
+            <section class="page" id="page-federated">
+
+                <div class="page-hero hero-federated">
+
+                    <div class="eyebrow">02 / FEDERATED TRAINING</div>
+
+                    <h1>Data stays local.<br><em>Updates are shared.</em></h1>
+
+                    <p>
+                        Clients train locally; the server aggregates model
+                        parameters using FedAvg.
+                    </p>
+
+                    <div class="hero-statline">
+                        <span><b>FedAvg</b> aggregation</span>
+                        <span><b>5</b> clients</span>
+                        <span><b>5</b> rounds</span>
+                    </div>
+
+                </div>
+
+
+                <article class="panel flow-panel">
+
+                    <div class="panel-head">
+                        <div>
+                            <h3>Federated training cycle</h3>
+                            <p>Simulated client workflow</p>
+                        </div>
+
+                        <span class="subtle-chip">Local partitions</span>
+                    </div>
+
+
+                    <div class="fed-flow">
+
+                        <div class="fed-step" id="fedGlobal">
+                            <div class="fed-icon">▣</div>
+                            <b>Global model</b>
+                            <small>Broadcast to clients</small>
+                        </div>
+
+                        <div class="fed-connector" id="fedBroadcast">
+                            ↓ Broadcast
+                        </div>
+
+                        <div class="fed-clients">
+
+                            <div class="fed-client" data-client="1">
+                                Client 01<small>Local train</small>
+                            </div>
+
+                            <div class="fed-client" data-client="2">
+                                Client 02<small>Local train</small>
+                            </div>
+
+                            <div class="fed-client" data-client="3">
+                                Client 03<small>Local train</small>
+                            </div>
+
+                            <div class="fed-client" data-client="4">
+                                Client 04<small>Local train</small>
+                            </div>
+
+                            <div class="fed-client" data-client="5">
+                                Client 05<small>Local train</small>
+                            </div>
+
+                        </div>
+
+                        <div class="fed-connector" id="fedReturn">
+                            ↑ Model updates
+                        </div>
+
+                        <div class="fed-step agg" id="fedAggregator">
+                            <div class="fed-icon">⟲</div>
+                            <b>FedAvg aggregator</b>
+                            <small>Sample-weighted averaging</small>
+                        </div>
+
+                        <div class="fed-connector" id="fedUpdate">
+                            ↓ Updated weights
+                        </div>
+
+                        <div class="fed-step return" id="fedUpdated">
+                            <div class="fed-icon">↻</div>
+                            <b>Updated global model</b>
+                            <small>Next round</small>
+                        </div>
+
+                    </div>
+
+
+                    <div class="demo-controls">
+
+                        <button id="runRound" class="primary-btn">
+                            Animate training cycle ▶
+                        </button>
+
+                        <div class="round-output" id="roundOutput" aria-live="polite">
+                            Ready
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <div class="two-grid">
+
+                    <article class="panel chart-panel">
+
+                        <div class="panel-head">
+                            <div>
+                                <h3>Accuracy by round</h3>
+                                <p>Recorded simulation snapshot</p>
+                            </div>
+                        </div>
+
+                        <canvas id="roundAccuracy" height="260"></canvas>
+
+                    </article>
+
+
+                    <article class="panel chart-panel">
+
+                        <div class="panel-head">
+                            <div>
+                                <h3>Client participation</h3>
+                                <p>Standard vs energy-aware strategy</p>
+                            </div>
+                        </div>
+
+                        <canvas id="participationChart" height="260"></canvas>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================================
+                 4. ENERGY INTELLIGENCE
+            ================================================== -->
+
+            <section class="page" id="page-energy">
+
+                <div class="page-hero hero-energy">
+
+                    <div class="eyebrow">03 / ENERGY INTELLIGENCE</div>
+
+                    <h1>Reduce training cost.<br><em>Keep performance.</em></h1>
+
+                    <p>
+                        Energy-aware client selection in the existing
+                        participation simulation.
+                    </p>
+
+                    <div class="hero-statline">
+                        <span><b>32.4%</b> simulated reduction</span>
+                        <span><b>15</b> selected participations</span>
+                    </div>
+
+                </div>
+
+
+                <div class="metric-grid three" id="energyMetrics"></div>
+
+
+                <div class="two-grid">
+
+                    <article class="panel chart-panel">
+
+                        <div class="panel-head">
+                            <div>
+                                <h3>Energy per round</h3>
+                                <p>Simulation units</p>
+                            </div>
+                        </div>
+
+                        <canvas id="energyRounds" height="280"></canvas>
+
+                    </article>
+
+
+                    <article class="panel chart-panel">
+
+                        <div class="panel-head">
+                            <div>
+                                <h3>Total energy comparison</h3>
+                                <p>Standard and energy-aware</p>
+                            </div>
+                        </div>
+
+                        <canvas id="energyCompare" height="280"></canvas>
+
+                    </article>
+
+                </div>
+
+
+                <article class="panel">
+
+                    <div class="panel-head">
+                        <div>
+                            <h3>Client participation</h3>
+                            <p>Across five rounds</p>
+                        </div>
+                    </div>
+
+                    <div class="comparison-strip">
+
+                        <div>
+                            <span class="big-num">25</span>
+                            <small>Standard participations</small>
+
+                            <div class="bar-track">
+                                <div class="bar-fill standard" style="width:100%"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <span class="big-num">15</span>
+                            <small>Energy-aware participations</small>
+
+                            <div class="bar-track">
+                                <div class="bar-fill energy" style="width:60%"></div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="energy-footnote">
+                        Simulated energy: 75.00 standard units vs
+                        50.70 energy-aware units.
+                    </div>
+
+                </article>
+
+            </section>
+
+
+
+            <!-- =================================================
+                 5. SECURITY CENTER
+            ================================================== -->
+
+            <section class="page" id="page-security">
+
+                <div class="page-hero hero-iot">
+
+                    <div class="eyebrow">04 / SECURITY MONITORING</div>
+
+                    <h1>Threat detection.<br><em>Traffic intelligence.</em></h1>
+
+                    <p>
+                        Simulate benign and DDoS traffic scenarios and
+                        inspect the security pipeline.
+                    </p>
+
+                    <div class="hero-statline">
+                        <span><b>IDS</b> detection</span>
+                        <span><b>Benign</b> traffic</span>
+                        <span><b>DDoS</b> simulation</span>
+                    </div>
+
+                </div>
+
+
+                <!-- SECURITY METRICS -->
+
+                <article class="panel">
+
+                    <div class="panel-head">
+
+                        <div>
+                            <h3>Security statistics</h3>
+                            <p>Simulation counters</p>
+                        </div>
+
+                        <span class="status-pill good" id="securityStatus">
+                            READY
+                        </span>
+
+                    </div>
+
+
+                    <div class="security-stats-grid">
+
+                        <div class="security-stat">
+                            <small>Total events</small>
+                            <b id="securityTotal">0</b>
+                        </div>
+
+                        <div class="security-stat">
+                            <small>Benign events</small>
+                            <b id="securityBenign">0</b>
+                        </div>
+
+                        <div class="security-stat">
+                            <small>Attack events</small>
+                            <b id="securityAttacks">0</b>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- SCENARIO CONTROLS -->
+
+                <article class="panel">
+
+                    <div class="panel-head">
+                        <div>
+                            <h3>Traffic simulation</h3>
+                            <p>Trigger a test scenario</p>
+                        </div>
+                    </div>
+
+                    <div class="security-controls">
+
+                        <button class="primary-btn" id="simulateBenign">
+                            ✓ Simulate Benign
+                        </button>
+
+                        <button class="attack-btn" id="simulateDDoS">
+                            ⚠ Simulate DDoS
+                        </button>
+
+                        <button class="ghost-btn" id="resetSecurity">
+                            ↻ Reset
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- DETECTION RESULT -->
+
+                <article class="panel">
+
+                    <div class="panel-head">
+                        <div>
+                            <h3>Detection result</h3>
+                            <p>Scenario analysis and model inference</p>
+                        </div>
+                    </div>
+
+
+                    <!-- REAL ML DETECTION -->
+
+                    <div class="ml-detection-panel">
+
+                        <div class="ml-detection-header">
+
+                            <div>
+                                <h3>Real ML Detection</h3>
+                                <p>
+                                    Run the trained Random Forest model
+                                    on a dataset traffic sample.
+                                </p>
+                            </div>
+
+                            <span class="status-pill good" id="mlModelStatus">
+                                MODEL READY
+                            </span>
+
+                        </div>
+
+                        <button class="btn btn-primary" id="runMLDetection">
+                            Run ML Detection
+                        </button>
+
+                        <div id="mlPredictionResult" class="security-result">
+                            <p>Click Run ML Detection to test the trained model.</p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- EXISTING SECURITY SCENARIO RESULT -->
+
+                    <div id="securityResult" class="security-result">
+                        <p>Select a traffic scenario to begin testing.</p>
+                    </div>
+
+                </article>
+
+
+                <!-- SECURITY PIPELINE -->
+
+                <article class="panel">
+
+                    <div class="panel-head">
+                        <div>
+                            <h3>Detection pipeline</h3>
+                            <p>Select a stage to inspect it</p>
+                        </div>
+                    </div>
+
+                    <div class="security-steps">
+
+                        <button class="security-step" data-security-step="input">
+                            <b>01</b>
+                            <span>Traffic input</span>
+                        </button>
+
+                        <button class="security-step" data-security-step="processing">
+                            <b>02</b>
+                            <span>Feature processing</span>
+                        </button>
+
+                        <button class="security-step" data-security-step="model">
+                            <b>03</b>
+                            <span>ML detection</span>
+                        </button>
+
+                        <button class="security-step" data-security-step="response">
+                            <b>04</b>
+                            <span>Response</span>
+                        </button>
+
+                    </div>
+
+                    <div id="securityStepInfo" class="step-info">
+                        Click a pipeline stage to see its role.
+                    </div>
+
+                </article>
+
+
+                <!-- SIMULATED EVENT HISTORY -->
+
+                <article class="panel">
+
+                    <div class="panel-head">
+
+                        <div>
+                            <h3>Event history</h3>
+                            <p>Generated simulation events</p>
+                        </div>
+
+                        <button class="ghost-btn" id="clearSecurityHistory">
+                            Clear history
+                        </button>
+
+                    </div>
+
+                    <div id="securityHistory">
+                        <p>No security events yet.</p>
+                    </div>
+
+                </article>
+
+
+                <!-- REAL ML DATABASE HISTORY -->
+
+                <article class="panel">
+
+                    <div class="panel-head">
+
+                        <div>
+                            <h3>Real Detection History</h3>
+                            <p>Recorded model predictions from SQLite database</p>
+                        </div>
+
+                        <button class="ghost-btn" id="refreshMLHistory">
+                            ↻ Refresh
+                        </button>
+
+                    </div>
+
+
+                    <!-- REAL DATABASE STATISTICS -->
+
+                    <div class="security-stats-grid">
+
+                        <div class="security-stat">
+                            <small>Total detections</small>
+                            <b id="realDetectionTotal">0</b>
+                        </div>
+
+                        <div class="security-stat">
+                            <small>Benign traffic</small>
+                            <b id="realDetectionBenign">0</b>
+                        </div>
+
+                        <div class="security-stat">
+                            <small>Attack detections</small>
+                            <b id="realDetectionAttacks">0</b>
+                        </div>
+
+                    </div>
+
+
+                    <!-- DATABASE RECORDS -->
+
+                    <div id="mlDetectionHistory">
+                        <p>Loading real detection history...</p>
+                    </div>
+
+                </article>
+
+
+                <!-- DISCLAIMER -->
+
+                <p class="simulation-label">
+                    Scenario controls and IoT animations are simulated.
+                    ML predictions use dataset replay samples through the trained
+                    model. This dashboard is not connected to live network traffic.
+                </p>
+
+            </section>
+
+
+
+            <!-- =================================================
+                 6. IOT ENVIRONMENT
+            ================================================== -->
+
+            <section class="page" id="page-iot">
+
+                <div class="page-hero hero-iot">
+
+                    <div class="eyebrow">05 / EDGE ENVIRONMENT</div>
+
+                    <h1>Sensor network.<br><em>Traffic detection.</em></h1>
+
+                    <p>
+                        Illustrative sensor network and network-flow
+                        intrusion detection pipeline.
+                    </p>
+
+                    <div class="hero-statline">
+                        <span><b>4</b> sensor types</span>
+                        <span><b>1</b> gateway</span>
+                        <span><b>IDS</b> pipeline</span>
+                    </div>
+
+                </div>
+
+
+                <!-- INTERACTIVE TRAFFIC FLOW -->
+
+                <article class="panel flow-panel">
+
+                    <div class="panel-head">
+
+                        <div>
+                            <h3>Simulated traffic flow</h3>
+                            <p>Click the nodes to inspect each stage</p>
+                        </div>
+
+                        <span class="status-pill good" id="iotFlowStatus">
+                            SIMULATION READY
+                        </span>
+
+                    </div>
+
+
+                    <!-- CONTROLS -->
+
+                    <div class="traffic-controls">
+
+                        <button class="primary-btn" id="startTraffic">
+                            ▶ Start traffic
+                        </button>
+
+                        <button class="ghost-btn" id="stopTraffic">
+                            ■ Stop
+                        </button>
+
+                        <button class="ghost-btn" id="clearTraffic">
+                            ↻ Reset
+                        </button>
+
+                    </div>
+
+
+                    <!-- COUNTERS -->
+
+                    <div class="traffic-counter">
+
+                        <div>
+                            <small>Packets processed</small>
+                            <b id="packetsProcessed">0</b>
+                        </div>
+
+                        <div>
+                            <small>Benign</small>
+                            <b class="benign-value" id="benignPackets">0</b>
+                        </div>
+
+                        <div>
+                            <small>DDoS</small>
+                            <b class="attack-value" id="attackPackets">0</b>
+                        </div>
+
+                    </div>
+
+
+                    <!-- SVG TRAFFIC FLOW -->
+
+                    <div class="diagram-scroll">
+
+                        <svg id="interactiveTraffic"
+                             class="interactive-traffic-svg"
+                             viewBox="0 0 1000 350"
+                             role="img"
+                             aria-label="IoT sensor traffic passing through a gateway, feature extraction, SentinelFL and output">
+
+                            <defs>
+
+                                <marker id="trafficHead"
+                                        markerWidth="9"
+                                        markerHeight="9"
+                                        refX="7"
+                                        refY="3"
+                                        orient="auto"
+                                        markerUnits="strokeWidth">
+                                    <path d="M0 0 L0 6 L8 3 Z" fill="#53e0d1"/>
+                                </marker>
+
+                            </defs>
+
+
+                            <!-- SENSORS -->
+
+                            <g class="traffic-node clickable-node"
+                               data-flow-node="sensors">
+
+                                <rect x="35" y="110" width="150" height="95" rx="16"/>
+
+                                <text x="110" y="147">IoT Sensors</text>
+
+                                <text class="node-sub" x="110" y="172">
+                                    Device data
+                                </text>
+
+                            </g>
+
+
+                            <path class="traffic-path"
+                                  d="M185 157 H245"
+                                  marker-end="url(#trafficHead)"/>
+
+
+                            <!-- GATEWAY -->
+
+                            <g class="traffic-node clickable-node"
+                               data-flow-node="gateway">
+
+                                <rect x="250" y="110" width="150" height="95" rx="16"/>
+
+                                <text x="325" y="147">Gateway</text>
+
+                                <text class="node-sub" x="325" y="172">
+                                    Data relay
+                                </text>
+
+                            </g>
+
+
+                            <path class="traffic-path"
+                                  d="M400 157 H460"
+                                  marker-end="url(#trafficHead)"/>
+
+
+                            <!-- FEATURE EXTRACTION -->
+
+                            <g class="traffic-node clickable-node"
+                               data-flow-node="features">
+
+                                <rect x="465" y="110" width="160" height="95" rx="16"/>
+
+                                <text x="545" y="147">Features</text>
+
+                                <text class="node-sub" x="545" y="172">
+                                    Flow statistics
+                                </text>
+
+                            </g>
+
+
+                            <path class="traffic-path"
+                                  d="M625 157 H685"
+                                  marker-end="url(#trafficHead)"/>
+
+
+                            <!-- ML -->
+
+                            <g class="traffic-node clickable-node"
+                               data-flow-node="ml">
+
+                                <rect x="690" y="110" width="140" height="95" rx="16"/>
+
+                                <text x="760" y="147">SentinelFL</text>
+
+                                <text class="node-sub" x="760" y="172">
+                                    ML detection
+                                </text>
+
+                            </g>
+
+
+                            <path class="traffic-path"
+                                  d="M830 157 H875"
+                                  marker-end="url(#trafficHead)"/>
+
+
+                            <!-- OUTPUT -->
+
+                            <g class="traffic-node clickable-node"
+                               data-flow-node="output">
+
+                                <rect x="880" y="110" width="100" height="95" rx="16"/>
+
+                                <text x="930" y="147">Output</text>
+
+                                <text class="node-sub" x="930" y="172">
+                                    Alert
+                                </text>
+
+                            </g>
+
+
+                            <!-- MOVING PACKET -->
+
+                            <circle id="trafficPacket"
+                                    class="traffic-packet benign"
+                                    cx="185"
+                                    cy="157"
+                                    r="7"
+                                    opacity="1"/>
+
+                        </svg>
+
+                    </div>
+
+
+                    <div id="trafficNodeInfo" class="step-info">
+                        Click a node to inspect the traffic processing stage.
+                    </div>
+
+                </article>
+
+
+                <!-- SENSOR READINGS -->
+
+                <article class="panel">
+
+                    <div class="panel-head">
+
+                        <div>
+                            <h3>Sensor readings</h3>
+                            <p>Simulated environmental values</p>
+                        </div>
+
+                        <span class="status-pill good" id="sensorStatus">
+                            SIMULATION READY
+                        </span>
+
+                    </div>
+
+
+                    <div class="sensor-grid">
+
+
+                        <button class="sensor-card interactive-sensor"
+                                data-sensor="temperature">
+
+                            <div class="sensor-icon temp">♨</div>
+
+                            <div class="sensor-label">Temperature</div>
+
+                            <div class="sensor-reading" id="temperatureValue">
+                                27.4 °C
+                            </div>
+
+                            <small>Click for sensor details</small>
+
+                        </button>
+
+
+                        <button class="sensor-card interactive-sensor"
+                                data-sensor="smoke">
+
+                            <div class="sensor-icon smoke">◉</div>
+
+                            <div class="sensor-label">Smoke</div>
+
+                            <div class="sensor-reading" id="smokeValue">
+                                12 ppm
+                            </div>
+
+                            <small>Click for sensor details</small>
+
+                        </button>
+
+
+                        <button class="sensor-card interactive-sensor"
+                                data-sensor="motion">
+
+                            <div class="sensor-icon motion">⌁</div>
+
+                            <div class="sensor-label">Motion</div>
+
+                            <div class="sensor-reading" id="motionValue">
+                                Inactive
+                            </div>
+
+                            <small>Click for sensor details</small>
+
+                        </button>
+
+
+                        <button class="sensor-card interactive-sensor"
+                                data-sensor="light">
+
+                            <div class="sensor-icon light">☼</div>
+
+                            <div class="sensor-label">Light</div>
+
+                            <div class="sensor-reading" id="lightValue">
+                                340 lux
+                            </div>
+
+                            <small>Click for sensor details</small>
+
+                        </button>
+
+                    </div>
+
+
+                    <div id="sensorDetail" class="step-info">
+                        Select a sensor to view its details.
+                    </div>
+
+                </article>
+
+
+                <!-- INTERACTIVE NETWORK TRAFFIC -> IDS PIPELINE -->
+
+                <article class="panel flow-panel" id="idsPipelinePanel">
+
+                    <div class="panel-head">
+
+                        <div>
+                            <h3>Network traffic → IDS</h3>
+                            <p>Click each stage to inspect the classification pipeline</p>
+                        </div>
+
+                        <span class="subtle-chip">Interactive pipeline</span>
+
+                    </div>
+
+
+                    <div class="diagram-scroll">
+
+                        <svg class="dataflow-svg traffic-svg interactive-ids-pipeline"
+                             viewBox="0 0 950 160"
+                             role="img"
+                             aria-label="Interactive intrusion detection pipeline">
+
+                            <defs>
+
+                                <marker id="trafficArrowStatic"
+                                        markerWidth="10"
+                                        markerHeight="10"
+                                        refX="8"
+                                        refY="3"
+                                        orient="auto"
+                                        markerUnits="strokeWidth">
+                                    <path d="M0,0 L0,6 L9,3 z" fill="#53e0d1"/>
+                                </marker>
+
+                            </defs>
+
+
+                            <!-- STAGE 1: NETWORK TRAFFIC -->
+
+                            <g class="df-node ids-pipeline-node"
+                               data-ids-step="traffic"
+                               tabindex="0"
+                               role="button"
+                               aria-label="Inspect network traffic">
+
+                                <rect x="20" y="40" width="165" height="80" rx="12"/>
+
+                                <text x="102" y="72">Network traffic</text>
+
+                                <text class="sub" x="102" y="95">
+                                    Packets / flows
+                                </text>
+
+                            </g>
+
+
+                            <path class="df-arrow"
+                                  d="M185 80 H220"
+                                  marker-end="url(#trafficArrowStatic)"/>
+
+
+                            <!-- STAGE 2: FEATURE EXTRACTION -->
+
+                            <g class="df-node ids-pipeline-node"
+                               data-ids-step="features"
+                               tabindex="0"
+                               role="button"
+                               aria-label="Inspect feature extraction">
+
+                                <rect x="220" y="40" width="190" height="80" rx="12"/>
+
+                                <text x="315" y="72">Feature extraction</text>
+
+                                <text class="sub" x="315" y="95">
+                                    Flow statistics
+                                </text>
+
+                            </g>
+
+
+                            <path class="df-arrow"
+                                  d="M410 80 H450"
+                                  marker-end="url(#trafficArrowStatic)"/>
+
+
+                            <!-- STAGE 3: SENTINELFL IDS -->
+
+                            <g class="df-node ids-pipeline-node"
+                               data-ids-step="model"
+                               tabindex="0"
+                               role="button"
+                               aria-label="Run SentinelFL ML detection">
+
+                                <rect x="450" y="40" width="180" height="80" rx="12"/>
+
+                                <text x="540" y="72">SentinelFL IDS</text>
+
+                                <text class="sub" x="540" y="95">
+                                    Click to run ML
+                                </text>
+
+                            </g>
+
+
+                            <path class="df-arrow"
+                                  d="M630 80 H670"
+                                  marker-end="url(#trafficArrowStatic)"/>
+
+
+                            <!-- STAGE 4: CLASSIFICATION -->
+
+                            <g class="df-node accent ids-pipeline-node"
+                               data-ids-step="output"
+                               tabindex="0"
+                               role="button"
+                               aria-label="Inspect classification output">
+
+                                <rect x="670" y="40" width="120" height="80" rx="12"/>
+
+                                <text x="730" y="72">Classification</text>
+
+                                <text class="sub" x="730" y="95">
+                                    Benign / DDoS
+                                </text>
+
+                            </g>
+
+                        </svg>
+
+                    </div>
+
+
+                    <!-- INTERACTIVE PIPELINE DESCRIPTION -->
+
+                    <div id="idsPipelineInfo"
+                         class="step-info"
+                         aria-live="polite">
+
+                        Click Network traffic to begin exploring the pipeline.
+
+                    </div>
+
+                </article>
+
+
+                <!-- IOT DISCLAIMER -->
+
+                <p class="simulation-label">
+                    Sensor readings and traffic animations are simulated.
+                    The Random Forest prediction uses dataset replay samples.
+                    No physical IoT devices or live network traffic are connected.
+                </p>
+
+            </section>
+
+        </div>
+
+
+        <!-- FOOTER -->
+
+        <footer class="footer">
+
+            <span>SENTINELFL · IoT INTRUSION DETECTION</span>
+
+            <span>Research simulation</span>
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+<!-- SCRIPTS -->
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>

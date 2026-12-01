@@ -1,0 +1,57 @@
+{
+    "status": "success",
+    "algorithm": "Centralized Training",
+    "model": "NumPy Neural Network",
+    "architecture": {
+        "input_features": 37,
+        "hidden_layer": 32,
+        "hidden_activation": "ReLU",
+        "output_layer": 1,
+        "output_activation": "Sigmoid"
+    },
+    "epochs": 10,
+    "learning_rate": 0.01,
+    "batch_size": 128,
+    "training_samples": 77057,
+    "test_samples": 19266,
+    "initial_metrics": {
+        "accuracy": 50.1765,
+        "precision": 48.2926,
+        "recall": 49.4016,
+        "f1_score": 48.8408,
+        "specificity": 50.8958,
+        "false_positive_rate": 49.1042,
+        "false_negative_rate": 50.5984,
+        "loss": 0.772309,
+        "true_positives": 4582,
+        "true_negatives": 5085,
+        "false_positives": 4906,
+        "false_negatives": 4693,
+        "total_samples": 19266,
+        "benign_samples": 9991,
+        "attack_samples": 9275
+    },
+    "final_metrics": {
+        "accuracy": 99.974,
+        "precision": 99.9677,
+        "recall": 99.9784,
+        "f1_score": 99.973,
+        "specificity": 99.97,
+        "false_positive_rate": 0.03,
+        "false_negative_rate": 0.0216,
+        "loss": 0.002772,
+        "true_positives": 9273,
+        "true_negatives": 9988,
+        "false_positives": 3,
+        "false_negatives": 2,
+        "total_samples": 19266,
+        "benign_samples": 9991,
+        "attack_samples": 9275
+    },
+    "training_time_seconds": 1.9863,
+    "total_execution_time_seconds": 3.1135,
+    "artifacts": {
+        "model_file": "models\\sentinelfl_centralized_nn.npz",
+        "predictions_file": "results\\centralized_nn_test_predictions.csv"
+    }
+}

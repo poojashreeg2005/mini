@@ -1,0 +1,7 @@
+experiment,removed_features,remaining_feature_count,accuracy,balanced_accuracy,precision,recall,f1_score,roc_auc,training_time_seconds,accuracy_change_vs_baseline,f1_change_vs_baseline,auc_change_vs_baseline
+Baseline_All_36_Features,[],36,1.0,1.0,1.0,1.0,1.0,1.0,6.7290425300598145,0.0,0.0,0.0
+A_Remove_IPv,['IPv'],35,1.0,1.0,1.0,1.0,1.0,1.0,3.571516752243042,0.0,0.0,0.0
+B_Remove_Flag_Counts,"['syn_count', 'fin_count', 'rst_count']",33,1.0,1.0,1.0,1.0,1.0,1.0,3.061197280883789,0.0,0.0,0.0
+C_Remove_Std_Variance,"['Std', 'Variance']",34,1.0,1.0,1.0,1.0,1.0,1.0,2.980295181274414,0.0,0.0,0.0
+D_Remove_Max_Std_Variance,"['Max', 'Std', 'Variance']",33,1.0,1.0,1.0,1.0,1.0,0.9999999999999999,2.7792959213256836,0.0,0.0,-1.1102230246251565e-16
+E_Combined_Redundancy_Removal,"['IPv', 'syn_count', 'fin_count', 'rst_count', 'Max', 'Std', 'Variance']",29,1.0,1.0,1.0,1.0,1.0,1.0,2.407423973083496,0.0,0.0,0.0

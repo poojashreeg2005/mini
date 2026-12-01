@@ -1,0 +1,668 @@
+{
+    "dataset": {
+        "training_samples": 77060,
+        "test_samples": 19266,
+        "feature_count": 37
+    },
+    "missing_and_infinite_values": {
+        "Rate": {
+            "missing_train": 0,
+            "missing_test": 0,
+            "infinite_train": 3,
+            "infinite_test": 0
+        },
+        "Std": {
+            "missing_train": 3,
+            "missing_test": 0,
+            "infinite_train": 0,
+            "infinite_test": 0
+        },
+        "Variance": {
+            "missing_train": 3,
+            "missing_test": 0,
+            "infinite_train": 0,
+            "infinite_test": 0
+        }
+    },
+    "constant_features": [],
+    "low_variance_features": [],
+    "feature_target_correlations": [
+        {
+            "feature": "Number",
+            "correlation_with_label": 0.9994058645965552,
+            "absolute_correlation": 0.9994058645965552
+        },
+        {
+            "feature": "HTTPS",
+            "correlation_with_label": -0.7890929313529539,
+            "absolute_correlation": 0.7890929313529539
+        },
+        {
+            "feature": "ack_flag_number",
+            "correlation_with_label": -0.7675302206600438,
+            "absolute_correlation": 0.7675302206600438
+        },
+        {
+            "feature": "Header_Length",
+            "correlation_with_label": -0.677205833196856,
+            "absolute_correlation": 0.677205833196856
+        },
+        {
+            "feature": "Time_To_Live",
+            "correlation_with_label": -0.563017112595338,
+            "absolute_correlation": 0.563017112595338
+        },
+        {
+            "feature": "Std",
+            "correlation_with_label": -0.4777818762739422,
+            "absolute_correlation": 0.4777818762739422
+        },
+        {
+            "feature": "AVG",
+            "correlation_with_label": -0.47113885570840336,
+            "absolute_correlation": 0.47113885570840336
+        },
+        {
+            "feature": "Max",
+            "correlation_with_label": -0.45932990977927324,
+            "absolute_correlation": 0.45932990977927324
+        },
+        {
+            "feature": "syn_count",
+            "correlation_with_label": 0.36177303731380656,
+            "absolute_correlation": 0.36177303731380656
+        },
+        {
+            "feature": "syn_flag_number",
+            "correlation_with_label": 0.34270361427369933,
+            "absolute_correlation": 0.34270361427369933
+        },
+        {
+            "feature": "ICMP",
+            "correlation_with_label": 0.341216612995474,
+            "absolute_correlation": 0.341216612995474
+        },
+        {
+            "feature": "rst_count",
+            "correlation_with_label": 0.2686689496358044,
+            "absolute_correlation": 0.2686689496358044
+        },
+        {
+            "feature": "TCP",
+            "correlation_with_label": -0.26576726032492265,
+            "absolute_correlation": 0.26576726032492265
+        },
+        {
+            "feature": "rst_flag_number",
+            "correlation_with_label": 0.26480856403045927,
+            "absolute_correlation": 0.26480856403045927
+        },
+        {
+            "feature": "fin_count",
+            "correlation_with_label": 0.25715999253084376,
+            "absolute_correlation": 0.25715999253084376
+        },
+        {
+            "feature": "IPv",
+            "correlation_with_label": 0.24879216626332276,
+            "absolute_correlation": 0.24879216626332276
+        },
+        {
+            "feature": "ARP",
+            "correlation_with_label": -0.24879216626332246,
+            "absolute_correlation": 0.24879216626332246
+        },
+        {
+            "feature": "DNS",
+            "correlation_with_label": -0.24053377765677633,
+            "absolute_correlation": 0.24053377765677633
+        },
+        {
+            "feature": "fin_flag_number",
+            "correlation_with_label": 0.2362134914250834,
+            "absolute_correlation": 0.2362134914250834
+        },
+        {
+            "feature": "Variance",
+            "correlation_with_label": -0.2308644905443363,
+            "absolute_correlation": 0.2308644905443363
+        },
+        {
+            "feature": "Min",
+            "correlation_with_label": -0.16307673659067395,
+            "absolute_correlation": 0.16307673659067395
+        },
+        {
+            "feature": "Tot sum",
+            "correlation_with_label": 0.11443831685088258,
+            "absolute_correlation": 0.11443831685088258
+        },
+        {
+            "feature": "ack_count",
+            "correlation_with_label": 0.11059237550049789,
+            "absolute_correlation": 0.11059237550049789
+        },
+        {
+            "feature": "SSH",
+            "correlation_with_label": -0.09710016371583478,
+            "absolute_correlation": 0.09710016371583478
+        },
+        {
+            "feature": "psh_flag_number",
+            "correlation_with_label": -0.0801568839219334,
+            "absolute_correlation": 0.0801568839219334
+        },
+        {
+            "feature": "DHCP",
+            "correlation_with_label": -0.06640325723159499,
+            "absolute_correlation": 0.06640325723159499
+        },
+        {
+            "feature": "ece_flag_number",
+            "correlation_with_label": -0.03487592160734773,
+            "absolute_correlation": 0.03487592160734773
+        },
+        {
+            "feature": "IGMP",
+            "correlation_with_label": -0.032429604302864984,
+            "absolute_correlation": 0.032429604302864984
+        },
+        {
+            "feature": "cwr_flag_number",
+            "correlation_with_label": -0.02792016038146589,
+            "absolute_correlation": 0.02792016038146589
+        },
+        {
+            "feature": "UDP",
+            "correlation_with_label": 0.02360393972861293,
+            "absolute_correlation": 0.02360393972861293
+        },
+        {
+            "feature": "SMTP",
+            "correlation_with_label": 0.020137919030495954,
+            "absolute_correlation": 0.020137919030495954
+        },
+        {
+            "feature": "Telnet",
+            "correlation_with_label": 0.019430851630797833,
+            "absolute_correlation": 0.019430851630797833
+        },
+        {
+            "feature": "IRC",
+            "correlation_with_label": -0.016742586311298196,
+            "absolute_correlation": 0.016742586311298196
+        },
+        {
+            "feature": "Protocol Type",
+            "correlation_with_label": -0.01122967621036001,
+            "absolute_correlation": 0.01122967621036001
+        },
+        {
+            "feature": "HTTP",
+            "correlation_with_label": -0.006559520762490527,
+            "absolute_correlation": 0.006559520762490527
+        },
+        {
+            "feature": "IAT",
+            "correlation_with_label": 0.003795961318947348,
+            "absolute_correlation": 0.003795961318947348
+        }
+    ],
+    "high_correlation_warnings": [
+        {
+            "feature": "Number",
+            "correlation_with_label": 0.9994058645965552,
+            "absolute_correlation": 0.9994058645965552
+        }
+    ],
+    "mutual_information": [
+        {
+            "feature": "Number",
+            "mutual_information": 0.7023634969622742
+        },
+        {
+            "feature": "Tot sum",
+            "mutual_information": 0.654983204471498
+        },
+        {
+            "feature": "AVG",
+            "mutual_information": 0.6388783658416889
+        },
+        {
+            "feature": "ack_count",
+            "mutual_information": 0.6223884127698998
+        },
+        {
+            "feature": "Header_Length",
+            "mutual_information": 0.6217893705900011
+        },
+        {
+            "feature": "IAT",
+            "mutual_information": 0.5599075453385252
+        },
+        {
+            "feature": "Rate",
+            "mutual_information": 0.5539515393702574
+        },
+        {
+            "feature": "ack_flag_number",
+            "mutual_information": 0.5494826426604991
+        },
+        {
+            "feature": "HTTPS",
+            "mutual_information": 0.5428264833226946
+        },
+        {
+            "feature": "Time_To_Live",
+            "mutual_information": 0.5299230826940338
+        },
+        {
+            "feature": "Max",
+            "mutual_information": 0.5254883924709535
+        },
+        {
+            "feature": "Variance",
+            "mutual_information": 0.5128293625860756
+        },
+        {
+            "feature": "Std",
+            "mutual_information": 0.5112708273415447
+        },
+        {
+            "feature": "psh_flag_number",
+            "mutual_information": 0.3716796361950956
+        },
+        {
+            "feature": "TCP",
+            "mutual_information": 0.3635836579672118
+        },
+        {
+            "feature": "UDP",
+            "mutual_information": 0.2745626639330183
+        },
+        {
+            "feature": "Min",
+            "mutual_information": 0.2652915494079442
+        },
+        {
+            "feature": "syn_flag_number",
+            "mutual_information": 0.13603378182481363
+        },
+        {
+            "feature": "ICMP",
+            "mutual_information": 0.11331708863161016
+        },
+        {
+            "feature": "Protocol Type",
+            "mutual_information": 0.10558778630314869
+        },
+        {
+            "feature": "IPv",
+            "mutual_information": 0.09839468429972276
+        },
+        {
+            "feature": "syn_count",
+            "mutual_information": 0.09459855698322417
+        },
+        {
+            "feature": "ARP",
+            "mutual_information": 0.09014749477059447
+        },
+        {
+            "feature": "fin_flag_number",
+            "mutual_information": 0.0798700513748325
+        },
+        {
+            "feature": "DNS",
+            "mutual_information": 0.07252368868619041
+        },
+        {
+            "feature": "rst_flag_number",
+            "mutual_information": 0.06155383285613358
+        },
+        {
+            "feature": "fin_count",
+            "mutual_information": 0.05930155307116958
+        },
+        {
+            "feature": "rst_count",
+            "mutual_information": 0.05294887230786216
+        },
+        {
+            "feature": "HTTP",
+            "mutual_information": 0.049525017441153896
+        },
+        {
+            "feature": "SSH",
+            "mutual_information": 0.008051084509012485
+        },
+        {
+            "feature": "DHCP",
+            "mutual_information": 0.007984321485531298
+        },
+        {
+            "feature": "IGMP",
+            "mutual_information": 0.004677595430624182
+        },
+        {
+            "feature": "IRC",
+            "mutual_information": 0.0013050161950562966
+        },
+        {
+            "feature": "cwr_flag_number",
+            "mutual_information": 0.0003770636613664724
+        },
+        {
+            "feature": "ece_flag_number",
+            "mutual_information": 0.0
+        },
+        {
+            "feature": "Telnet",
+            "mutual_information": 0.0
+        },
+        {
+            "feature": "SMTP",
+            "mutual_information": 0.0
+        }
+    ],
+    "class_separation": [
+        {
+            "feature": "Header_Length",
+            "benign_min": 0.0,
+            "benign_max": 60.0,
+            "attack_min": 0.0,
+            "attack_max": 40.0,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "Protocol Type",
+            "benign_min": 0.0,
+            "benign_max": 17.0,
+            "attack_min": 0.0,
+            "attack_max": 17.0,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "Time_To_Live",
+            "benign_min": 0.0,
+            "benign_max": 248.6,
+            "attack_min": 28.14,
+            "attack_max": 226.87,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "Rate",
+            "benign_min": 8.286665441735767,
+            "benign_max": Infinity,
+            "attack_min": 1.272070358718431e-05,
+            "attack_max": Infinity,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "fin_flag_number",
+            "benign_min": 0.0,
+            "benign_max": 0.8,
+            "attack_min": 0.0,
+            "attack_max": 1.0,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "syn_flag_number",
+            "benign_min": 0.0,
+            "benign_max": 1.0,
+            "attack_min": 0.0,
+            "attack_max": 1.0,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "rst_flag_number",
+            "benign_min": 0.0,
+            "benign_max": 1.0,
+            "attack_min": 0.0,
+            "attack_max": 1.0,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "psh_flag_number",
+            "benign_min": 0.0,
+            "benign_max": 1.0,
+            "attack_min": 0.0,
+            "attack_max": 1.0,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "ack_flag_number",
+            "benign_min": 0.0,
+            "benign_max": 1.0,
+            "attack_min": 0.0,
+            "attack_max": 1.0,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "ece_flag_number",
+            "benign_min": 0.0,
+            "benign_max": 0.2,
+            "attack_min": 0.0,
+            "attack_max": 0.07,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "cwr_flag_number",
+            "benign_min": 0.0,
+            "benign_max": 0.2,
+            "attack_min": 0.0,
+            "attack_max": 0.02,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "ack_count",
+            "benign_min": 0.0,
+            "benign_max": 10.0,
+            "attack_min": 0.0,
+            "attack_max": 100.0,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "syn_count",
+            "benign_min": 0.0,
+            "benign_max": 10.0,
+            "attack_min": 0.0,
+            "attack_max": 100.0,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "fin_count",
+            "benign_min": 0.0,
+            "benign_max": 8.0,
+            "attack_min": 0.0,
+            "attack_max": 100.0,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "rst_count",
+            "benign_min": 0.0,
+            "benign_max": 10.0,
+            "attack_min": 0.0,
+            "attack_max": 100.0,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "HTTP",
+            "benign_min": 0.0,
+            "benign_max": 1.0,
+            "attack_min": 0.0,
+            "attack_max": 1.0,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "HTTPS",
+            "benign_min": 0.0,
+            "benign_max": 1.0,
+            "attack_min": 0.0,
+            "attack_max": 1.0,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "DNS",
+            "benign_min": 0.0,
+            "benign_max": 1.0,
+            "attack_min": 0.0,
+            "attack_max": 0.61,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "Telnet",
+            "benign_min": 0.0,
+            "benign_max": 0.0,
+            "attack_min": 0.0,
+            "attack_max": 0.01,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "SMTP",
+            "benign_min": 0.0,
+            "benign_max": 0.0,
+            "attack_min": 0.0,
+            "attack_max": 0.01,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "SSH",
+            "benign_min": 0.0,
+            "benign_max": 0.4,
+            "attack_min": 0.0,
+            "attack_max": 0.02,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "IRC",
+            "benign_min": 0.0,
+            "benign_max": 0.1,
+            "attack_min": 0.0,
+            "attack_max": 0.01,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "TCP",
+            "benign_min": 0.0,
+            "benign_max": 1.0,
+            "attack_min": 0.0,
+            "attack_max": 1.0,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "UDP",
+            "benign_min": 0.0,
+            "benign_max": 1.0,
+            "attack_min": 0.0,
+            "attack_max": 1.0,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "DHCP",
+            "benign_min": 0.0,
+            "benign_max": 0.5,
+            "attack_min": 0.0,
+            "attack_max": 0.08,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "ARP",
+            "benign_min": 0.0,
+            "benign_max": 1.0,
+            "attack_min": 0.0,
+            "attack_max": 0.62,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "ICMP",
+            "benign_min": 0.0,
+            "benign_max": 0.5,
+            "attack_min": 0.0,
+            "attack_max": 1.0,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "IGMP",
+            "benign_min": 0.0,
+            "benign_max": 0.2,
+            "attack_min": 0.0,
+            "attack_max": 0.04,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "IPv",
+            "benign_min": 0.0,
+            "benign_max": 1.0,
+            "attack_min": 0.38,
+            "attack_max": 1.0,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "Tot sum",
+            "benign_min": 198.0,
+            "benign_max": 61961.0,
+            "attack_min": 60.0,
+            "attack_max": 205263.0,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "Min",
+            "benign_min": 60.0,
+            "benign_max": 2974.0,
+            "attack_min": 46.0,
+            "attack_max": 374.0,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "Max",
+            "benign_min": 60.0,
+            "benign_max": 27578.0,
+            "attack_min": 60.0,
+            "attack_max": 15994.0,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "AVG",
+            "benign_min": 60.0,
+            "benign_max": 6824.5,
+            "attack_min": 60.0,
+            "attack_max": 2052.63,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "Std",
+            "benign_min": 0.0,
+            "benign_max": 8474.422999040506,
+            "attack_min": 0.0,
+            "attack_max": 1924.1970619539788,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "IAT",
+            "benign_min": 1.1920928955078125e-06,
+            "benign_max": 0.137620997428894,
+            "attack_min": 0.0,
+            "attack_max": 78612.00389949084,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "Number",
+            "benign_min": 1.0,
+            "benign_max": 10.0,
+            "attack_min": 1.0,
+            "attack_max": 100.0,
+            "perfect_class_range_separation": false
+        },
+        {
+            "feature": "Variance",
+            "benign_min": 0.0,
+            "benign_max": 71815845.16666667,
+            "attack_min": 0.0,
+            "attack_max": 3702534.333232324,
+            "perfect_class_range_separation": false
+        }
+    ],
+    "perfectly_separated_features": [],
+    "execution_time_seconds": 31.0682
+}

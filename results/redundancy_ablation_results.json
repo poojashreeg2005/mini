@@ -1,0 +1,95 @@
+[
+    {
+        "experiment": "Baseline_All_36_Features",
+        "removed_features": [],
+        "remaining_feature_count": 36,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "roc_auc": 1.0,
+        "training_time_seconds": 6.7290425300598145
+    },
+    {
+        "experiment": "A_Remove_IPv",
+        "removed_features": [
+            "IPv"
+        ],
+        "remaining_feature_count": 35,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "roc_auc": 1.0,
+        "training_time_seconds": 3.571516752243042
+    },
+    {
+        "experiment": "B_Remove_Flag_Counts",
+        "removed_features": [
+            "syn_count",
+            "fin_count",
+            "rst_count"
+        ],
+        "remaining_feature_count": 33,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "roc_auc": 1.0,
+        "training_time_seconds": 3.061197280883789
+    },
+    {
+        "experiment": "C_Remove_Std_Variance",
+        "removed_features": [
+            "Std",
+            "Variance"
+        ],
+        "remaining_feature_count": 34,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "roc_auc": 1.0,
+        "training_time_seconds": 2.980295181274414
+    },
+    {
+        "experiment": "D_Remove_Max_Std_Variance",
+        "removed_features": [
+            "Max",
+            "Std",
+            "Variance"
+        ],
+        "remaining_feature_count": 33,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "roc_auc": 0.9999999999999999,
+        "training_time_seconds": 2.7792959213256836
+    },
+    {
+        "experiment": "E_Combined_Redundancy_Removal",
+        "removed_features": [
+            "IPv",
+            "syn_count",
+            "fin_count",
+            "rst_count",
+            "Max",
+            "Std",
+            "Variance"
+        ],
+        "remaining_feature_count": 29,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "roc_auc": 1.0,
+        "training_time_seconds": 2.407423973083496
+    }
+]

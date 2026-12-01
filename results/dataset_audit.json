@@ -1,0 +1,75 @@
+{
+    "training_dataset": {
+        "rows": 77060,
+        "columns": 38,
+        "label_column": "Label",
+        "duplicate_report": {
+            "total_rows": 77060,
+            "duplicate_rows": 0,
+            "unique_rows": 77060
+        },
+        "feature_duplicate_report": {
+            "feature_duplicate_rows": 0,
+            "unique_feature_rows": 77060,
+            "feature_groups_with_conflicting_labels": 0
+        },
+        "class_distribution": {
+            "0": {
+                "count": 39962,
+                "percentage": 51.8583
+            },
+            "1": {
+                "count": 37098,
+                "percentage": 48.1417
+            }
+        },
+        "missing_values": {
+            "total_missing_values": 6,
+            "columns_with_missing_values": {
+                "Std": 3,
+                "Variance": 3
+            }
+        }
+    },
+    "independent_test_dataset": {
+        "rows": 19266,
+        "columns": 38,
+        "label_column": "Label",
+        "duplicate_report": {
+            "total_rows": 19266,
+            "duplicate_rows": 0,
+            "unique_rows": 19266
+        },
+        "feature_duplicate_report": {
+            "feature_duplicate_rows": 0,
+            "unique_feature_rows": 19266,
+            "feature_groups_with_conflicting_labels": 0
+        },
+        "class_distribution": {
+            "0": {
+                "count": 9991,
+                "percentage": 51.8582
+            },
+            "1": {
+                "count": 9275,
+                "percentage": 48.1418
+            }
+        },
+        "missing_values": {
+            "total_missing_values": 0,
+            "columns_with_missing_values": {}
+        }
+    },
+    "column_compatibility": {
+        "training_only_columns": [],
+        "test_only_columns": []
+    },
+    "train_test_overlap": {
+        "common_feature_columns": 37,
+        "unique_training_feature_rows": 77060,
+        "unique_test_feature_rows": 19266,
+        "overlapping_feature_rows": 0,
+        "overlap_percentage_of_test": 0.0
+    },
+    "audit_execution_time_seconds": 2.766
+}

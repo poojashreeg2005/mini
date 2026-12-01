@@ -1,0 +1,29 @@
+{
+    "model": "Centralized Random Forest - Number Removed",
+    "removed_feature": "Number",
+    "feature_count": 36,
+    "training_samples": 77057,
+    "test_samples": 19266,
+    "accuracy": 0.9999480950897955,
+    "precision": 0.9998921949115999,
+    "recall": 1.0,
+    "f1_score": 0.999946094550159,
+    "specificity": 0.9998999099189271,
+    "false_positive_rate": 0.00010009008107296567,
+    "false_negative_rate": 0.0,
+    "true_negatives": 9990,
+    "false_positives": 1,
+    "false_negatives": 0,
+    "true_positives": 9275,
+    "training_time_seconds": 5.809320449829102,
+    "confusion_matrix": [
+        [
+            9990,
+            1
+        ],
+        [
+            0,
+            9275
+        ]
+    ]
+}

@@ -1,0 +1,239 @@
+{
+    "dataset": "C:\\Users\\vijit\\OneDrive\\Desktop\\Pooja\\miniproject-1\\data\\training_pool.csv",
+    "rows": 77060,
+    "column_count": 38,
+    "columns": [
+        {
+            "column": "Header_Length",
+            "dtype": "float64",
+            "unique_values": 551,
+            "missing_values": 0
+        },
+        {
+            "column": "Protocol Type",
+            "dtype": "int64",
+            "unique_values": 4,
+            "missing_values": 0
+        },
+        {
+            "column": "Time_To_Live",
+            "dtype": "float64",
+            "unique_values": 2556,
+            "missing_values": 0
+        },
+        {
+            "column": "Rate",
+            "dtype": "float64",
+            "unique_values": 52546,
+            "missing_values": 0
+        },
+        {
+            "column": "fin_flag_number",
+            "dtype": "float64",
+            "unique_values": 54,
+            "missing_values": 0
+        },
+        {
+            "column": "syn_flag_number",
+            "dtype": "float64",
+            "unique_values": 85,
+            "missing_values": 0
+        },
+        {
+            "column": "rst_flag_number",
+            "dtype": "float64",
+            "unique_values": 102,
+            "missing_values": 0
+        },
+        {
+            "column": "psh_flag_number",
+            "dtype": "float64",
+            "unique_values": 110,
+            "missing_values": 0
+        },
+        {
+            "column": "ack_flag_number",
+            "dtype": "float64",
+            "unique_values": 112,
+            "missing_values": 0
+        },
+        {
+            "column": "ece_flag_number",
+            "dtype": "float64",
+            "unique_values": 6,
+            "missing_values": 0
+        },
+        {
+            "column": "cwr_flag_number",
+            "dtype": "float64",
+            "unique_values": 5,
+            "missing_values": 0
+        },
+        {
+            "column": "ack_count",
+            "dtype": "int64",
+            "unique_values": 101,
+            "missing_values": 0
+        },
+        {
+            "column": "syn_count",
+            "dtype": "int64",
+            "unique_values": 82,
+            "missing_values": 0
+        },
+        {
+            "column": "fin_count",
+            "dtype": "int64",
+            "unique_values": 50,
+            "missing_values": 0
+        },
+        {
+            "column": "rst_count",
+            "dtype": "int64",
+            "unique_values": 98,
+            "missing_values": 0
+        },
+        {
+            "column": "HTTP",
+            "dtype": "float64",
+            "unique_values": 60,
+            "missing_values": 0
+        },
+        {
+            "column": "HTTPS",
+            "dtype": "float64",
+            "unique_values": 90,
+            "missing_values": 0
+        },
+        {
+            "column": "DNS",
+            "dtype": "float64",
+            "unique_values": 32,
+            "missing_values": 0
+        },
+        {
+            "column": "Telnet",
+            "dtype": "float64",
+            "unique_values": 2,
+            "missing_values": 0
+        },
+        {
+            "column": "SMTP",
+            "dtype": "float64",
+            "unique_values": 2,
+            "missing_values": 0
+        },
+        {
+            "column": "SSH",
+            "dtype": "float64",
+            "unique_values": 8,
+            "missing_values": 0
+        },
+        {
+            "column": "IRC",
+            "dtype": "float64",
+            "unique_values": 3,
+            "missing_values": 0
+        },
+        {
+            "column": "TCP",
+            "dtype": "float64",
+            "unique_values": 98,
+            "missing_values": 0
+        },
+        {
+            "column": "UDP",
+            "dtype": "float64",
+            "unique_values": 97,
+            "missing_values": 0
+        },
+        {
+            "column": "DHCP",
+            "dtype": "float64",
+            "unique_values": 15,
+            "missing_values": 0
+        },
+        {
+            "column": "ARP",
+            "dtype": "float64",
+            "unique_values": 40,
+            "missing_values": 0
+        },
+        {
+            "column": "ICMP",
+            "dtype": "float64",
+            "unique_values": 69,
+            "missing_values": 0
+        },
+        {
+            "column": "IGMP",
+            "dtype": "float64",
+            "unique_values": 5,
+            "missing_values": 0
+        },
+        {
+            "column": "IPv",
+            "dtype": "float64",
+            "unique_values": 40,
+            "missing_values": 0
+        },
+        {
+            "column": "Tot sum",
+            "dtype": "int64",
+            "unique_values": 10677,
+            "missing_values": 0
+        },
+        {
+            "column": "Min",
+            "dtype": "int64",
+            "unique_values": 217,
+            "missing_values": 0
+        },
+        {
+            "column": "Max",
+            "dtype": "int64",
+            "unique_values": 2144,
+            "missing_values": 0
+        },
+        {
+            "column": "AVG",
+            "dtype": "float64",
+            "unique_values": 10938,
+            "missing_values": 0
+        },
+        {
+            "column": "Std",
+            "dtype": "float64",
+            "unique_values": 29676,
+            "missing_values": 3
+        },
+        {
+            "column": "IAT",
+            "dtype": "float64",
+            "unique_values": 53131,
+            "missing_values": 0
+        },
+        {
+            "column": "Number",
+            "dtype": "int64",
+            "unique_values": 44,
+            "missing_values": 0
+        },
+        {
+            "column": "Variance",
+            "dtype": "float64",
+            "unique_values": 30446,
+            "missing_values": 3
+        },
+        {
+            "column": "Label",
+            "dtype": "int64",
+            "unique_values": 2,
+            "missing_values": 0
+        }
+    ],
+    "candidate_group_columns": [
+        "Time_To_Live",
+        "IPv"
+    ]
+}

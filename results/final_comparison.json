@@ -1,0 +1,48 @@
+{
+    "status": "success",
+    "models": {
+        "Centralized Random Forest": {
+            "accuracy": 99.9948,
+            "precision": 100.0,
+            "recall": 99.9892,
+            "f1_score": 99.9946,
+            "specificity": null,
+            "false_positive_rate": null,
+            "false_negative_rate": null,
+            "training_time_seconds": null
+        },
+        "Centralized Neural Network": {
+            "accuracy": 99.974,
+            "precision": 99.9677,
+            "recall": 99.9784,
+            "f1_score": 99.973,
+            "specificity": 99.97,
+            "false_positive_rate": 0.03,
+            "false_negative_rate": 0.0216,
+            "training_time_seconds": 1.9863
+        },
+        "Federated Neural Network": {
+            "accuracy": 99.8962,
+            "precision": 99.946,
+            "recall": 99.8383,
+            "f1_score": 99.8921,
+            "specificity": 99.95,
+            "false_positive_rate": 0.05,
+            "false_negative_rate": 0.1617,
+            "training_time_seconds": 4.492
+        }
+    },
+    "federated_minus_centralized_nn": {
+        "accuracy": -0.0778,
+        "precision": -0.0217,
+        "recall": -0.1401,
+        "f1_score": -0.0809,
+        "specificity": -0.02,
+        "false_positive_rate": 0.02,
+        "false_negative_rate": 0.1401
+    },
+    "interpretation": {
+        "comparison": "Federated Neural Network vs Centralized Neural Network",
+        "note": "Both neural networks use the same architecture. Federated training uses simulated non-IID clients."
+    }
+}
